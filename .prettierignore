@@ -1,0 +1,5 @@
+# Sealed by checksum, or written by a run. Formatting them would change them.
+eval/sealed
+results
+data
+package-lock.json

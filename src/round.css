@@ -1,0 +1,808 @@
+:root {
+  --paper: #faf9f5;
+  --plate: white;
+  --ink: #20231f;
+  --mute: #605f59;
+  --line: #d4d3ca;
+  --hair: #e5e4db;
+  --wash: #f0efe8;
+  --plum: #242722;
+  --signal: #b83c19;
+  --signal-line: #be421c;
+  --blush: #fcece3;
+}
+body {
+  min-width: 0;
+}
+button,
+.primary,
+.outline {
+  border-radius: 3px;
+}
+.primary:hover {
+  background: #42473e;
+}
+header {
+  gap: 18px;
+  padding: 0 2.7%;
+  height: 60px;
+}
+header nav button {
+  padding-inline: 10px;
+  font-size: 14px;
+}
+header .meta button {
+  font-size: 13px;
+  padding: 6px 8px;
+}
+header .meta span {
+  font-size: 12px;
+  margin-right: 0;
+}
+header .nav-count {
+  background: var(--signal);
+}
+main.shell {
+  padding: 14px 3% 24px;
+}
+.oLine,
+.oIntro,
+.oTitle,
+.oFooter,
+.oLetterfoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.eyeline,
+.oTitle span,
+.oFooter span {
+  font: 12px/1.4 var(--mono);
+  color: var(--mute);
+}
+.eyeline {
+  text-transform: uppercase;
+  letter-spacing: 1.1px;
+}
+.oModes {
+  display: flex;
+  gap: 16px;
+}
+.oModes button {
+  font-size: 13px;
+  padding: 6px 0;
+  border: 0;
+  border-radius: 0;
+  border-bottom: 2px solid transparent;
+  color: var(--mute);
+}
+.oModes button[aria-pressed='true'] {
+  border-color: var(--signal);
+  color: var(--ink);
+}
+.oIntro {
+  padding: 18px 0 24px;
+}
+.oIntro h1,
+.oLetter h1 {
+  font-size: clamp(32px, 3.65vw, 54px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+  margin-bottom: 8px;
+}
+.goNow {
+  background: var(--signal);
+  color: white;
+  padding: 15px 22px;
+  white-space: nowrap;
+  font-size: 16px;
+}
+.goNow span {
+  margin-left: 16px;
+}
+.goNow:hover {
+  background: #8d2a0d;
+}
+.oGrid,
+.oLetter {
+  display: grid;
+  grid-template-columns: minmax(0, 2.1fr) minmax(315px, 1fr);
+  gap: 3%;
+}
+.oGrid > section,
+.owners {
+  min-width: 0;
+  border-top: 1px solid var(--ink);
+}
+.oTitle {
+  padding: 10px 0;
+}
+.oTitle h2 {
+  font-size: 24px;
+}
+.peopleList {
+  max-height: 306px;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+.peopleList button {
+  display: grid;
+  width: 100%;
+  text-align: left;
+  grid-template-columns: 1fr 67px 56px 18px;
+  padding: 9px 4px;
+  gap: 4px;
+  align-items: center;
+  font-size: 14px;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+}
+.peopleList button span,
+.peopleList small {
+  color: var(--mute);
+  font-size: 12px;
+}
+.peopleList button.chosen {
+  background: var(--wash);
+  color: var(--signal);
+}
+.peopleList button:hover {
+  background: var(--blush);
+}
+.compareFast {
+  font-size: 14px;
+  border-top: 1px solid var(--ink);
+  border-radius: 0;
+  padding: 12px 0;
+  text-align: left;
+  width: 100%;
+}
+.oFocus {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  font-size: 14px;
+}
+.oFocus button {
+  padding: 0;
+  text-align: left;
+}
+.oFooter {
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+  padding: 10px 0;
+  justify-content: flex-start;
+  gap: 24px;
+}
+.oFooter span {
+  margin-left: auto;
+}
+.oFooter button {
+  padding: 4px 0;
+  font-size: 13px;
+}
+.oLetter {
+  grid-template-columns: 30% 1fr;
+  margin-top: 25px;
+}
+.oLetter .peopleList {
+  max-height: 435px;
+}
+.oLetter article {
+  background: white;
+  padding: 30px 40px;
+  border: 1px solid var(--line);
+  box-shadow: 4px 6px 0 var(--wash);
+  align-self: start;
+}
+.oLetter h1 {
+  margin-top: 14px;
+}
+.oLetter article p {
+  margin-bottom: 24px;
+}
+.oLetter article > button {
+  display: grid;
+  grid-template-columns: 120px 1fr 80px;
+  text-align: left;
+  align-items: center;
+  width: 100%;
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+  gap: 15px;
+}
+.oLetterfoot {
+  padding-top: 25px;
+  border-top: 1px solid var(--line);
+}
+.ovTimeline .oIntro {
+  padding: 10px 0;
+}
+.ovTimeline h1 {
+  font-size: 30px;
+}
+@media (max-width: 1150px) {
+  header {
+    gap: 10px;
+    padding: 0 16px;
+  }
+  header nav button {
+    font-size: 13px;
+    padding-inline: 6px;
+  }
+  header .meta > span:not(.changed),
+  header .meta .changed > span:not([role]) {
+    display: none;
+  }
+  header .brand {
+    font-size: 18px;
+  }
+  header .meta button {
+    padding: 5px;
+  }
+  .oLetter {
+    grid-template-columns: minmax(310px, 33%) 1fr;
+  }
+}
+@media (max-width: 940px) {
+  header {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding: 8px 14px;
+  }
+  header nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    min-height: 38px;
+  }
+  .oGrid,
+  .oLetter {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .oIntro,
+  .oLine,
+  .oFooter {
+    flex-wrap: wrap;
+  }
+  .oLetter .peopleList {
+    max-height: 155px;
+  }
+  .oIntro h1 {
+    font-size: 35px;
+  }
+  .oIntro {
+    padding: 18px 0;
+  }
+  .eyeline {
+    font-size: 11px;
+  }
+  .oTitle h2 {
+    font-size: 21px;
+  }
+  .oModes {
+    gap: 12px;
+  }
+  .oTitle span {
+    font-size: 11px;
+  }
+  .oFooter {
+    gap: 8px;
+  }
+  .oLetter article {
+    padding: 16px;
+  }
+  .oLetter article > button {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .oLetterfoot {
+    flex-wrap: wrap;
+  }
+  .oFooter span {
+    margin: 0;
+  }
+  .oLine {
+    gap: 4px;
+  }
+  .oLetter .goNow {
+    font-size: 14px;
+  }
+}
+@media (max-width: 620px) {
+  header nav {
+    flex-wrap: wrap;
+    justify-content: start;
+  }
+  header nav button {
+    height: 32px;
+    font-size: 12px;
+    padding: 0 5px;
+  }
+  header .brand svg {
+    width: 22px;
+  }
+  header .brand {
+    gap: 6px;
+    font-size: 17px;
+  }
+  header .meta button {
+    font-size: 12px;
+    padding: 4px;
+  }
+  header .meta:has(.changed) {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  header nav .nav-count {
+    margin-left: 3px;
+    padding: 1px 3px;
+  }
+  main.shell {
+    padding: 12px 16px;
+  }
+  .goNow {
+    width: 100%;
+    padding: 12px;
+  }
+  .oIntro p {
+    font-size: 14px;
+  }
+  .oModes {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .oModes button {
+    font-size: 12px;
+  }
+  .oLine {
+    flex-direction: column-reverse;
+    align-items: start;
+    gap: 14px;
+  }
+  .oTitle h2 {
+    font-size: 20px;
+  }
+  .oTitle span {
+    font-size: 10px;
+  }
+}
+.peopleList {
+  max-height: 287px;
+}
+.peopleList button {
+  height: 41px;
+}
+.oTitle {
+  padding-bottom: 6px;
+}
+.oFooter {
+  margin-top: 8px;
+}
+.oIntro {
+  padding: 13px 0 21px;
+}
+.oFocus {
+  font-size: 13px;
+}
+.oFocus {
+  position: relative;
+  line-height: 1.4;
+  min-height: 50px;
+}
+.oFocus button {
+  font-size: 13px;
+}
+.oFocus span {
+  color: var(--signal);
+  padding-right: 8px;
+}
+.owners .peopleList {
+  scrollbar-gutter: stable;
+}
+.peopleList button {
+  font-size: 14px;
+}
+.peopleList b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.oTitle h2 {
+  font-size: 23px;
+}
+.oIntro p {
+  font-size: 16px;
+}
+.oIntro h1 {
+  font-size: clamp(30px, 3.45vw, 52px);
+}
+.oGrid {
+  gap: 2.5%;
+}
+.oModes {
+  gap: 21px;
+}
+.ovTimeline h1 {
+  font-size: 28px;
+}
+.ovTimeline .goNow {
+  font-size: 14px;
+  padding: 10px 18px;
+}
+.ovTimeline .oIntro {
+  padding-block: 6px;
+}
+.ovTimeline .oIntro p {
+  font-size: 14px;
+}
+.brief {
+  padding: 18px 0;
+  background: transparent;
+  font-family: var(--sans);
+}
+.brief .brief-top {
+  padding-bottom: 16px;
+}
+.brief h1 {
+  font-size: 38px;
+  margin: 8px 0;
+}
+.brief-headline {
+  padding: 12px 0;
+}
+.brief-grid {
+  padding-top: 16px;
+  gap: 32px;
+}
+.brief .brief-open {
+  padding: 0;
+}
+.brief h2 {
+  font-size: 25px;
+}
+.brief-headline h2 {
+  max-width: none;
+}
+.brief-export {
+  min-width: 250px;
+}
+.brief-caption {
+  margin-bottom: 10px;
+}
+.start img {
+  max-width: 100%;
+}
+.start .primary {
+  background: var(--signal);
+}
+.start {
+  grid-template-columns: minmax(0, 1fr);
+}
+.pairReceipt {
+  margin-top: 8px;
+}
+body .drafts .key-queue {
+  font-size: 12px;
+  padding: 4px 0;
+  gap: 12px;
+  margin-bottom: 9px;
+  background: transparent;
+}
+body .drafts .key-queue button {
+  font-size: 12px;
+  padding: 4px 8px;
+}
+@media (max-width: 1150px) {
+  .oIntro p {
+    font-size: 14px;
+  }
+  header:has(.changed) {
+    gap: 8px;
+  }
+  header:has(.changed) .brand {
+    font-size: 16px;
+  }
+  header:has(.changed) .brand svg {
+    width: 24px;
+  }
+  .legend {
+    flex-wrap: wrap;
+  }
+  .legend button,
+  .keys {
+    font-size: 13px;
+  }
+}
+@media (max-width: 760px) {
+  .oIntro h1 {
+    font-size: 33px;
+  }
+  .oTitle h2 {
+    font-size: 18px;
+  }
+  .oTitle span {
+    font-size: 10px;
+  }
+  .oModes {
+    gap: 8px;
+  }
+  .brief-headline {
+    gap: 6px;
+  }
+  .brief-grid {
+    display: flex;
+    flex-direction: column;
+  }
+  .brief-aside {
+    order: -1;
+  }
+  .brief-person {
+    gap: 4px;
+  }
+  .brief .brief-export {
+    margin-top: 12px;
+  }
+  .selection,
+  .selection .actions,
+  .legend {
+    flex-wrap: wrap;
+  }
+  .graph {
+    overflow-x: auto;
+  }
+  .graph svg {
+    min-width: 970px;
+  }
+  .legend .keys {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    display: block;
+  }
+  .legend button {
+    padding: 4px;
+    font-size: 12px;
+  }
+  .start h1 {
+    font-size: 38px;
+  }
+  .start .tools {
+    justify-content: center;
+  }
+  .start p {
+    font-size: 15px;
+  }
+  .start button {
+    width: 100%;
+  }
+  .start {
+    padding-top: 22px;
+  }
+  .meta:has(> span:only-child) {
+    white-space: normal;
+    margin-left: 0;
+    max-width: 53%;
+  }
+  header .meta > span:only-child {
+    display: block;
+    font-size: 11px;
+  }
+  .oLine {
+    gap: 11px;
+  }
+  .oFooter {
+    justify-content: space-between;
+  }
+  .oFooter span {
+    font-size: 11px;
+  }
+  .oLetter article > button {
+    font-size: 14px;
+  }
+  .oLetter h1 {
+    font-size: 30px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+main.shell:has(.ovLetters, .ovTimeline) {
+  padding-bottom: 4px;
+}
+.pair .pairReceipt {
+  margin: 0;
+}
+@media (min-width: 950px) and (max-height: 810px) {
+  .pair .words {
+    font-size: 16.5px;
+    line-height: 1.32;
+  }
+  .pair .letter {
+    padding: 10px 0 8px 20px;
+  }
+  .pair .letter li > button {
+    padding-block: 2px;
+  }
+  .pair .subject {
+    margin: 0;
+    padding: 6px 0;
+    font-size: 18px;
+  }
+  .pair .savednote {
+    margin: 5px 0;
+    padding: 5px 10px;
+  }
+  .pair .decide {
+    padding: 6px 0;
+  }
+  .pair .address {
+    padding-bottom: 5px;
+  }
+  .pair .steps li {
+    padding-block: 4px;
+  }
+}
+.ovSites :is(.eyeline, .oTitle span, .oFooter span) {
+  color: #494c44;
+}
+.ovSites .expand {
+  padding: 4px 0;
+  font: 600 13px var(--sans);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.ovSites .peopleList[data-expanded] {
+  max-height: none;
+}
+.ovSites .quiet {
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+.ovSites .oFocus {
+  overflow-wrap: anywhere;
+}
+.ovSites .oTitle {
+  min-height: 48px;
+}
+.ovSites .peopleList button {
+  height: 44px;
+}
+.ovSites .peopleList {
+  max-height: 308px;
+}
+@media (min-width: 941px) {
+  .ovSites .owners {
+    align-self: start;
+    position: sticky;
+    top: 8px;
+  }
+  .ovSites .oFooter {
+    margin-top: 0;
+  }
+  .shell:has(.ovSites) {
+    padding-bottom: 8px;
+  }
+  .ovSites .oIntro {
+    padding: 12px 0 17px;
+  }
+}
+@media (max-width: 1150px) {
+  .ovSites .skyKey {
+    gap: 7px 9px;
+  }
+  .ovSites .skyKey span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .ovSites .siteName {
+    padding-inline: 6px;
+  }
+  .ovSites .oTitle {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+}
+.ovSites .peopleList button {
+  grid-template-columns: minmax(0, 1fr) 64px 65px 14px;
+}
+.ovSites .peopleList small {
+  white-space: nowrap;
+}
+.ovSites .peopleList .upcoming {
+  display: block;
+  border: 0;
+  color: var(--signal);
+}
+.ovSites .oFooter button {
+  font-size: 14px;
+}
+.ovSites .oFooter button b {
+  font: 600 16px var(--mono);
+  color: var(--signal);
+  margin-right: 4px;
+}
+.ovSites .oFooter button:disabled b {
+  color: var(--mute);
+}
+.ovSites[data-quiet] .oFocus span {
+  color: var(--ink);
+}
+.ovSites .owners:has([data-expanded]) {
+  position: static;
+}
+@media (max-width: 760px) {
+  .ovSites .oTitle span {
+    font-size: 11px;
+  }
+  .ovSites .oTitle {
+    column-gap: 12px;
+    row-gap: 2px;
+  }
+  .ovSites .oFooter button {
+    font-size: 13px;
+  }
+}
+.ovSites .oFooter button:disabled {
+  opacity: 1;
+  color: var(--mute);
+}
+.ovSites .oFooter span {
+  font-size: 12px;
+}
+.ovSites .peopleList button b {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}
+.ovSites .peopleList button {
+  height: auto;
+  min-height: 44px;
+}
+.ovSites .oTitle span,
+.ovSites .eyeline {
+  font-weight: 500;
+}
+.ovSites .oFocus button {
+  line-height: 1.45;
+}
+@media (max-width: 760px) {
+  .ovSites .oTitle span {
+    font-size: 12px;
+  }
+  .ovSites .oFooter span {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .ovSites .oTitle {
+    padding-bottom: 10px;
+  }
+  .ovSites .oFocus button {
+    font-size: 14px;
+  }
+}
+
+/* A part that broke. The header and everything already decided are still there. */
+.broke {
+  max-width: 720px;
+  margin: 72px auto;
+}
+.broke .tools {
+  margin: 22px 0 18px;
+}
+.broke small {
+  color: var(--mute);
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,239 @@
+.skyline,
+.plot {
+  min-width: 0;
+}
+.plots {
+  display: grid;
+  grid-auto-flow: row;
+  align-items: end;
+  padding-top: 2px;
+}
+.plot {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+  align-items: end;
+}
+.building {
+  display: block;
+  justify-self: center;
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.siteName {
+  display: flex;
+  align-self: stretch;
+  align-items: baseline;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 700;
+  gap: 6px;
+  padding: 7px 9% 6px;
+  border-top: 1px solid #72766d;
+  overflow-wrap: anywhere;
+}
+.siteName b {
+  color: var(--signal);
+  font: 600 16px var(--mono);
+}
+.plot:has([data-active]) .siteName {
+  background: var(--blush);
+  color: var(--signal);
+}
+.pane {
+  cursor: pointer;
+}
+.pane text {
+  font:
+    bold 16px Arial,
+    sans-serif;
+  fill: var(--ink);
+  pointer-events: none;
+}
+.pane .glass {
+  fill: white;
+  stroke: #656960;
+  stroke-width: 1;
+}
+.pane[data-stage='Reminder 1'] .glass {
+  fill: #fbe5d7;
+}
+.pane[data-stage='Reminder 2'] .glass {
+  fill: #f49d72;
+}
+.pane[data-stage='Escalate'] .glass {
+  fill: var(--signal);
+  stroke: #8d341c;
+}
+.pane[data-stage='Escalate'] text {
+  fill: white;
+  font-size: 19px;
+}
+.pane[data-stage='Wait'] .glass {
+  fill: #dedfd7;
+}
+.pane:is([data-stage='Review'], [data-stage='No due date']) .glass {
+  stroke: var(--signal);
+  stroke-width: 2;
+}
+.pane:is([data-stage='Received'], [data-stage='Cancelled']) .glass {
+  fill: #444942;
+}
+.pane[data-stage='Cancelled'] text {
+  fill: white;
+}
+.pane:is(:hover, [data-active], :focus-visible) .glass {
+  stroke: var(--ink);
+  stroke-width: 2.8;
+}
+.pane:focus-visible {
+  outline: 2px solid var(--signal);
+}
+.skyKey {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 13px;
+  padding: 8px 0 12px;
+}
+.skyKey span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #41453e;
+  font-size: 12.5px;
+}
+.skyKey b {
+  display: grid;
+  place-content: center;
+  width: 17px;
+  height: 17px;
+  font:
+    600 13px Arial,
+    sans-serif;
+  color: var(--ink);
+  border: 1px solid #87887f;
+  background: white;
+}
+.skyKey [data-kind='first'] b {
+  background: #fbe5d7;
+}
+.skyKey [data-kind='second'] b {
+  background: #f49d72;
+}
+.skyKey [data-kind='escalate'] b {
+  background: var(--signal);
+  color: white;
+  border-color: var(--signal);
+}
+.skyKey [data-kind='wait'] b {
+  background: #dedfd7;
+}
+.skyKey [data-kind='closed'] b {
+  background: #444942;
+  color: #444942;
+}
+.skyKey [data-kind='blocking'] b {
+  background: none;
+  border: 0;
+  border-bottom: 3px solid var(--signal);
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-opening]
+    .pane:is([data-stage='Reminder 1'], [data-stage='Reminder 2'], [data-stage='Escalate'])
+    .glass {
+    animation: lights 0.24s ease-out backwards;
+  }
+  [data-opening] .pane[data-stage='Reminder 2'] .glass {
+    animation-delay: 0.19s;
+  }
+  [data-opening] .pane[data-stage='Escalate'] .glass {
+    animation-delay: 0.38s;
+  }
+  .pane[data-closing] .glass {
+    animation: lightsOut 0.45s ease-out;
+  }
+  @keyframes lights {
+    from {
+      fill: #f7f6f0;
+    }
+  }
+  @keyframes lightsOut {
+    from {
+      fill: #f5a071;
+      stroke: var(--signal);
+      stroke-width: 3;
+    }
+  }
+}
+.skyline {
+  container-type: inline-size;
+}
+.plots .siteName b {
+  flex: none;
+  white-space: nowrap;
+}
+.plots .siteName span {
+  min-width: 0;
+}
+.plots .siteName b[data-none] {
+  color: #555950;
+}
+.plots[data-few] .siteName {
+  justify-content: center;
+  gap: 20px;
+}
+.plots[data-long] .siteName {
+  padding-inline: 12px;
+  font-size: 14px;
+  text-wrap: pretty;
+}
+.plots:not([data-long]) .plot[data-wide] {
+  grid-column: span 2;
+}
+@container (max-width:249px) {
+  .plots:not([data-long]) .plot[data-wide] {
+    grid-column: auto;
+  }
+}
+.plots:not([data-long]) .plot[data-wide] .siteName {
+  justify-content: center;
+  gap: 20px;
+}
+.skyKey [data-kind='wait'] b {
+  font-size: 14px;
+  letter-spacing: 0.03em;
+}
+@media (max-width: 760px) {
+  .ovSites .siteName {
+    font-size: 14px;
+  }
+  .ovSites .skyKey {
+    font-size: 13px;
+    gap: 9px 14px;
+  }
+}
+.plots .plot[data-fit]:only-child .building {
+  max-height: 256px;
+}
+.plots .plot:not(:only-child) .building {
+  max-width: calc(100% - 4px);
+}
+.plots .plot[data-wide]:only-child {
+  grid-column: 1/-1;
+}
+.plots[data-few] .plot:first-child:nth-last-child(2) .siteName,
+.plots[data-few] .plot:nth-child(2) .siteName {
+  gap: 12px;
+}
+.plots .siteName {
+  line-height: 1.4;
+}
+@media (max-width: 760px) {
+  .plots .siteName {
+    padding-bottom: 14px;
+  }
+  .plots .plot[data-fit]:only-child .building {
+    max-height: none;
+  }
+}

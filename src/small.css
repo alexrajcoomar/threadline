@@ -1,0 +1,138 @@
+/* Reading layouts below desktop width. */
+@media (max-width: 1150px) {
+  .drafts .desk {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .drafts .rows {
+    position: static;
+  }
+  .drafts .draftbar {
+    flex-wrap: wrap;
+  }
+  .drafts .draftbar p {
+    flex-basis: 100%;
+  }
+  .unseen,
+  .live {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .replies {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .issues article {
+    grid-template-columns: 105px minmax(0, 1fr) minmax(0, 1.2fr) auto;
+    gap: 8px 16px;
+  }
+}
+@media (max-width: 700px) {
+  .drafts .queue,
+  .drafts .pair,
+  .replies,
+  .xray {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .drafts .queue nav {
+    position: static;
+    display: flex;
+    overflow-x: auto;
+    gap: 4px;
+    padding-bottom: 6px;
+  }
+  .drafts .queue nav button {
+    width: auto;
+    flex: 0 0 auto;
+    gap: 10px;
+    border: 1px solid var(--line);
+  }
+  .drafts .draftbar,
+  .drafts .offline,
+  .drafts .pairhead {
+    flex-wrap: wrap;
+  }
+  .drafts .pairhead select {
+    max-width: 100%;
+    margin-left: 0;
+  }
+  .drafts .switch {
+    flex-wrap: wrap;
+  }
+  .drafts .address dd {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .drafts .address dt {
+    flex: 0 0 36px;
+  }
+  .drafts .unwritten {
+    padding: 16px;
+  }
+  .drafts .unwritten .split {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .drafts .letter li > button,
+  .drafts .steps ol {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .drafts .rows dl {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .drafts .rows [data-wide]:last-child,
+  .drafts .rows[data-roomy] [data-wide]:last-child {
+    margin-right: 0;
+    padding-bottom: 28px;
+  }
+  .issues article {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+  .issues article button {
+    align-self: flex-start;
+    margin-top: 6px;
+  }
+  .unseen table {
+    table-layout: fixed;
+  }
+  .unseen tbody th {
+    width: auto;
+  }
+  .unseen th,
+  .unseen td {
+    overflow-wrap: anywhere;
+  }
+  .unseen td {
+    padding-right: 5px;
+  }
+  .marks {
+    flex-wrap: wrap;
+  }
+  .marks button {
+    flex: 0 0 11px;
+  }
+  .unseen article {
+    padding: 14px;
+  }
+  .xray .drawing {
+    margin: 0 auto;
+  }
+  .xray .layers {
+    flex-wrap: wrap;
+    gap: 8px 20px;
+  }
+  dialog {
+    max-width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    overflow: auto;
+  }
+  dialog .split,
+  dialog .facts {
+    flex-wrap: wrap;
+  }
+}

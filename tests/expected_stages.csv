@@ -1,0 +1,43 @@
+item_id,days_late,stage_at_7_days,stage_at_10_days
+OI-001,22,Escalate,Escalate
+OI-002,14,Reminder 2,Reminder 2
+OI-003,7,Reminder 1,Reminder 1
+OI-004,5,Reminder 1,Reminder 1
+OI-005,25,Escalate,Wait
+OI-006,8,Wait,Wait
+OI-007,11,Reminder 2,Wait
+OI-008,,Not overdue,Not overdue
+OI-009,10,Reminder 1,Reminder 1
+OI-010,,Received,Received
+OI-011,28,Escalate,Escalate
+OI-012,6,Reminder 1,Reminder 1
+OI-013,,Received,Received
+OI-014,,Not overdue,Not overdue
+OI-015,13,Reminder 2,Reminder 2
+OI-016,,Not overdue,Not overdue
+OI-017,19,Wait,Wait
+OI-018,,Received,Received
+OI-019,14,Reminder 1,Reminder 1
+OI-020,,No due date,No due date
+OI-021,11,Reminder 2,Wait
+OI-022,,Not overdue,Not overdue
+OI-023,,Cancelled,Cancelled
+OI-024,13,Reminder 2,Reminder 2
+OI-025,7,Reminder 1,Reminder 1
+OI-026,,Not overdue,Not overdue
+OI-027,18,Wait,Wait
+OI-028,,Received,Received
+OI-029,20,Escalate,Escalate
+OI-030,,Not overdue,Not overdue
+OI-031,10,Reminder 1,Reminder 1
+OI-032,28,Reminder 1,Reminder 1
+OI-033,12,Reminder 2,Wait
+OI-034,,Not overdue,Not overdue
+OI-035,8,Reminder 1,Reminder 1
+OI-036,,Received,Received
+OI-037,11,Wait,Wait
+OI-038,,Not overdue,Not overdue
+OI-039,15,Reminder 2,Reminder 2
+OI-040,,Received,Received
+OI-041,,Not overdue,Not overdue
+OI-042,,Received,Received

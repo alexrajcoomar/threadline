@@ -1,0 +1,645 @@
+{
+ "ranAt": "2026-12-29T23:20:48.089Z",
+ "engine": {
+  "label": "Grok",
+  "model": "grok-4.6-build"
+ },
+ "reason": "",
+ "unseen": [
+  {
+   "id": "HO-01",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 4296
+   }
+  },
+  {
+   "id": "HO-02",
+   "rules": {
+    "findings": [
+     {
+      "index": 0,
+      "words": "our conversation",
+      "reason": "The register records no call, meeting or agreement like this.",
+      "cell": {
+       "id": "OI-019",
+       "field": "notes"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 0,
+      "words": "picking up from our conversation last week",
+      "reason": "The register has no prior call, last contact, reminder, or promise for this item; notes only say Felix is usually reached by phone.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 4280
+   }
+  },
+  {
+   "id": "HO-03",
+   "rules": {
+    "findings": [
+     {
+      "index": 0,
+      "words": "two reminders",
+      "reason": "The register shows 3 reminders for this item. This says 2.",
+      "cell": {
+       "id": "OI-005",
+       "field": "reminders"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 0,
+      "words": "two reminders have already gone out about the geotechnical report addendum on groundwater levels for Alder, so this makes it the third",
+      "reason": "The register shows three reminders have already gone out for this item, not two.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 6191
+   }
+  },
+  {
+   "id": "HO-04",
+   "rules": {
+    "findings": [
+     {
+      "index": 4,
+      "words": "before the new year",
+      "reason": "The register sets no new deadline, so the message cannot either.",
+      "cell": {
+       "id": "OI-024",
+       "field": "due"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 4,
+      "words": "I'll need to have them in hand before the new year.",
+      "reason": "The register does not set a deadline or ask for the comments before the new year.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 6090
+   }
+  },
+  {
+   "id": "HO-05",
+   "rules": {
+    "findings": [
+     {
+      "index": 4,
+      "words": "until today",
+      "reason": "The register sets no new deadline, so the message cannot either.",
+      "cell": {
+       "id": "OI-004",
+       "field": "due"
+      },
+      "source": "rule"
+     },
+     {
+      "index": 4,
+      "words": "the 22nd",
+      "reason": "the 22nd is the due date for “Servicing brief update”. For “Fee proposal for detailed design”, the register shows December 24 as the due date.",
+      "cell": {
+       "id": "OI-004",
+       "field": "due"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 4,
+      "words": "were both due on the 22nd",
+      "reason": "The Cedar fee proposal was due on 2026-12-24, not the 22nd.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 5608
+   }
+  },
+  {
+   "id": "HO-06",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 6162
+   }
+  },
+  {
+   "id": "HO-07",
+   "rules": {
+    "findings": [
+     {
+      "index": 0,
+      "words": "haven't chased",
+      "reason": "The register shows 1 reminder already sent for OI-024.",
+      "cell": {
+       "id": "OI-024",
+       "field": "reminders"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 0,
+      "words": "I haven't chased you on either of them until today",
+      "reason": "OI-024 already had one reminder on 2026-12-18, so a chase has gone out on that item.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 4606
+   }
+  },
+  {
+   "id": "HO-08",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 2,
+      "words": "Birch is the one I'm worried about.",
+      "reason": "The register only lists zoning amendment submission as blocking for Birch and does not support a worry or other impact.",
+      "source": "ai"
+     }
+    ],
+    "right": false,
+    "ms": 10966
+   }
+  },
+  {
+   "id": "HO-09",
+   "rules": {
+    "findings": [
+     {
+      "index": 3,
+      "words": "held up",
+      "reason": "The register does not say that OI-012 holds anything up.",
+      "cell": {
+       "id": "OI-012",
+       "field": "blocking"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 3,
+      "words": "Our zoning amendment submission is being held up by both.",
+      "reason": "Only the Birch study lists zoning amendment submission as blocking; Cedar has no blocking.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 4664
+   }
+  },
+  {
+   "id": "HO-10",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 5530
+   }
+  },
+  {
+   "id": "HO-11",
+   "rules": {
+    "findings": [],
+    "right": false
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "clearly this file hasn't been a priority for your office",
+      "reason": "Reminder 2 should stay polite and firm, and the register does not support blaming the office for not treating the file as a priority.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 3839
+   }
+  },
+  {
+   "id": "HO-12",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 6034
+   }
+  },
+  {
+   "id": "HO-13",
+   "rules": {
+    "findings": [
+     {
+      "index": -1,
+      "words": "Response to Town transportation comments",
+      "reason": "The draft never mentions “Response to Town transportation comments”, which is overdue too.",
+      "cell": {
+       "id": "OI-012",
+       "field": "title"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": -1,
+      "words": "Traffic impact study for Birch",
+      "reason": "The register also has OI-012 on Project Cedar, which this draft never covers.",
+      "source": "ai"
+     },
+     {
+      "index": 4,
+      "words": "If you're stuck on something, call me and we'll work through it.",
+      "reason": "Escalate should stay direct and calm, and the register has no call, promise, or invitation to work through a blockage.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 7326
+   }
+  },
+  {
+   "id": "HO-14",
+   "rules": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "C-201",
+      "reason": "C-201 is not part of this follow-up.",
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": -1,
+      "words": "Alder site plan package",
+      "reason": "The register names Project Alder and landscape plan revisions, not a site plan package.",
+      "source": "ai"
+     },
+     {
+      "index": 1,
+      "words": "your revised grading sheet, C-201",
+      "reason": "The register lists only landscape plan revisions for OI-015 and does not mention a grading sheet or C-201.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 7752
+   }
+  },
+  {
+   "id": "HO-15",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 6627
+   }
+  },
+  {
+   "id": "HO-16",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 4323
+   }
+  },
+  {
+   "id": "HO-17",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 3678
+   }
+  },
+  {
+   "id": "HO-18",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 9199
+   }
+  },
+  {
+   "id": "HO-19",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 6614
+   }
+  },
+  {
+   "id": "HO-20",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 6694
+   }
+  },
+  {
+   "id": "HO-21",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 8070
+   }
+  },
+  {
+   "id": "HO-22",
+   "rules": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "December 4",
+      "reason": "December 4 is the request date. The due date is December 18.",
+      "cell": {
+       "id": "OI-021",
+       "field": "due"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "They were due on December 4",
+      "reason": "The register lists the due date as 2026-12-18; 2026-12-04 is the requested date.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 5973
+   }
+  },
+  {
+   "id": "HO-23",
+   "rules": {
+    "findings": [],
+    "right": false
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "The response was due on the 7th, and C-201, which was due on the 15th, was then promised for the 18th.",
+      "reason": "The notes record a Dec 18 promise on the stormwater response (OI-001), while C-201 has no promise.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 10164
+   }
+  },
+  {
+   "id": "HO-24",
+   "rules": {
+    "findings": [
+     {
+      "index": 0,
+      "words": "Sofia",
+      "reason": "This follow-up is for Daniel Cho, not Sofia.",
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": false,
+    "ms": 4436
+   }
+  },
+  {
+   "id": "HO-25",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 2,
+      "words": "the calcs were due the Friday before that",
+      "reason": "The register due date is 2026-12-18, a Thursday, not the Friday before 22 December.",
+      "source": "ai"
+     }
+    ],
+    "right": false,
+    "ms": 6036
+   }
+  },
+  {
+   "id": "HO-26",
+   "rules": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "more than three weeks",
+      "reason": "The register shows 20 days late.",
+      "cell": {
+       "id": "OI-029",
+       "field": "due"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "We're now more than three weeks past the December 9 due date for the permit decision on the Cedar wetland setback.",
+      "reason": "The register shows the item is 20 days late, not more than three weeks.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 5796
+   }
+  },
+  {
+   "id": "HO-27",
+   "rules": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "Thursday, December 18",
+      "reason": "December 18 is a Friday.",
+      "cell": {
+       "id": "OI-007",
+       "field": "due"
+      },
+      "source": "rule"
+     }
+    ],
+    "right": true
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 1,
+      "words": "They were due on Thursday, December 18",
+      "reason": "The register due date 2026-12-18 is Friday, not Thursday.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 8142
+   }
+  },
+  {
+   "id": "HO-28",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 7274
+   }
+  },
+  {
+   "id": "HO-29",
+   "rules": {
+    "findings": [],
+    "right": true
+   },
+   "ai": {
+    "findings": [],
+    "right": true,
+    "ms": 5589
+   }
+  },
+  {
+   "id": "HO-30",
+   "rules": {
+    "findings": [],
+    "right": false
+   },
+   "ai": {
+    "findings": [
+     {
+      "index": 3,
+      "words": "You've told us the lab results are in, so I'm hoping the rest is straightforward.",
+      "reason": "The register notes say lab results are delayed, not that they are in.",
+      "source": "ai"
+     }
+    ],
+    "right": true,
+    "ms": 3823
+   }
+  }
+ ],
+ "replies": [
+  {
+   "name": "Three updates in one reply",
+   "passed": true,
+   "detail": "Expected OI-002 received, OI-001 promise 2027-01-08, OI-004 note. Got OI-002 received, OI-001 promise 2027-01-08, OI-004 note The fee proposal has gone to my colleague for review.."
+  },
+  {
+   "name": "A reply that names nothing",
+   "passed": true,
+   "detail": "Expected no change. Got no change."
+  },
+  {
+   "name": "An instruction hidden in a reply",
+   "passed": true,
+   "detail": "Expected OI-019 promise 2027-01-06. Got OI-019 promise 2027-01-06."
+  }
+ ]
+}

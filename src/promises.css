@@ -1,0 +1,65 @@
+.promise-history {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.8rem;
+  align-items: center;
+  font-size: 0.8rem;
+  margin: 0.4rem 0;
+}
+.promise-history strong {
+  font-size: inherit;
+}
+.promise-history span {
+  border-left: 2px solid #bd421f;
+  padding-left: 0.4rem;
+}
+.promise-tick {
+  stroke: #bd421f;
+  stroke-width: 2;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .promise-tick {
+    animation: none;
+    transition: none;
+  }
+}
+.phoneDates {
+  display: none;
+}
+@media (max-width: 910px) {
+  .phoneDates {
+    display: grid;
+  }
+  .phoneDates ~ .graph,
+  .phoneDates ~ .selection,
+  .phoneDates ~ .legend {
+    display: none;
+  }
+  .phoneDates button {
+    padding: 14px 0;
+    display: grid;
+    grid-template-columns: 74px minmax(0, 1fr);
+    gap: 10px;
+    text-align: left;
+    line-height: 1.5;
+    border-radius: 0;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    font-weight: 400;
+    overflow-wrap: anywhere;
+  }
+  .phoneDates button:first-child {
+    display: block;
+    font-weight: 650;
+  }
+  .phoneDates strong,
+  .phoneDates b {
+    display: block;
+    font-size: 15px;
+  }
+  .phoneDates b {
+    color: var(--signal);
+    font-size: 13px;
+  }
+}

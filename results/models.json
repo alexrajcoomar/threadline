@@ -1,0 +1,889 @@
+{
+ "ranAt": "2026-12-29T23:10:46.685Z",
+ "written": [
+  {
+   "by": "Plan default",
+   "name": "Daniel Cho",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.7-build",
+    "ms": 19430,
+    "tokens": {
+     "out": 1849,
+     "thinking": 1724
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "draft": {
+    "subject": "Project Elm unit area schedule",
+    "sentences": [
+     {
+      "text": "Hi Daniel,",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We need the unit area schedule in spreadsheet format for Project Elm, due December 19.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due"
+      ]
+     },
+     {
+      "text": "The lender package is waiting on it.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "When might you have it ready?",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "rules": [],
+   "ai": []
+  },
+  {
+   "by": "Plan default",
+   "name": "Avery Stone",
+   "error": "Grok did not answer within 90 seconds, so the call was stopped."
+  },
+  {
+   "by": "Plan default, no thinking",
+   "name": "Daniel Cho",
+   "error": "Grok could not finish this request. Try again."
+  },
+  {
+   "by": "Plan default, no thinking",
+   "name": "Avery Stone",
+   "error": "Grok could not finish this request. Try again."
+  },
+  {
+   "by": "grok-4.7",
+   "name": "Daniel Cho",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.7-build",
+    "ms": 16079,
+    "tokens": {
+     "out": 1618,
+     "thinking": 1493
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "draft": {
+    "subject": "Project Elm unit area schedule",
+    "sentences": [
+     {
+      "text": "Hi Daniel,",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We need the unit area schedule in spreadsheet format for Project Elm, due December 19.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due"
+      ]
+     },
+     {
+      "text": "The lender package is waiting on it.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "When might you have it ready?",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "rules": [],
+   "ai": []
+  },
+  {
+   "by": "grok-4.7",
+   "name": "Avery Stone",
+   "error": "Grok did not answer within 90 seconds, so the call was stopped."
+  },
+  {
+   "by": "grok-4.6",
+   "name": "Daniel Cho",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.6-build",
+    "ms": 7751,
+    "tokens": {
+     "out": 921,
+     "thinking": 796
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "draft": {
+    "subject": "Project Elm unit area schedule",
+    "sentences": [
+     {
+      "text": "Hi Daniel,",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We need the unit area schedule in spreadsheet format for Project Elm, due December 19.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due"
+      ]
+     },
+     {
+      "text": "The lender package is waiting on it.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "When might you have it ready?",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "rules": [],
+   "ai": []
+  },
+  {
+   "by": "grok-4.6",
+   "name": "Avery Stone",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.6-build",
+    "ms": 27665,
+    "tokens": {
+     "out": 4188,
+     "thinking": 3847
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "draft": {
+    "subject": "Four outstanding items on Alder, Birch, and Cedar",
+    "sentences": [
+     {
+      "text": "Hi Avery,",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We still need the response to Town engineering comments, 2nd submission (stormwater) for Project Alder, due December 7.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due"
+      ]
+     },
+     {
+      "text": "Two reminders have gone out after you promised it for December 11, then December 18.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "reminders",
+       "notes"
+      ]
+     },
+     {
+      "text": "The site plan resubmission is waiting on it.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "Renee Okafor is copied.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "We also need the revised grading plan, sheet C-201, due December 15, and the last reminder went out December 17.",
+      "ids": [
+       "OI-002"
+      ],
+      "fields": [
+       "title",
+       "due",
+       "last"
+      ]
+     },
+     {
+      "text": "Please send a firm delivery date for the stormwater response and a delivery date for the grading plan.",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "stage",
+       "title"
+      ]
+     },
+     {
+      "text": "When might the servicing brief update for Project Birch, due December 22, and the fee proposal for detailed design for Project Cedar, due December 24, be ready?",
+      "ids": [
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "stage",
+       "project",
+       "title",
+       "due"
+      ]
+     }
+    ]
+   },
+   "rules": [],
+   "ai": [
+    {
+     "index": 2,
+     "words": "Two reminders have gone out after you promised it for December 11, then December 18.",
+     "reason": "The register records two reminders and promises for Dec 11 then Dec 18, but not that both reminders went out after those promises."
+    }
+   ]
+  },
+  {
+   "by": "grok-4.5",
+   "name": "Daniel Cho",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.5-build",
+    "ms": 9569,
+    "tokens": {
+     "out": 1640,
+     "thinking": 1514
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "draft": {
+    "subject": "Unit area schedule for Project Elm",
+    "sentences": [
+     {
+      "text": "Hi Daniel,",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We need the unit area schedule in spreadsheet format for Project Elm, due December 19.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due"
+      ]
+     },
+     {
+      "text": "The lender package is waiting on it.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "When might you have it ready?",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "rules": [],
+   "ai": []
+  },
+  {
+   "by": "grok-4.5",
+   "name": "Avery Stone",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.5-build",
+    "ms": 38820,
+    "tokens": {
+     "out": 7534,
+     "thinking": 7161
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "draft": {
+    "subject": "Alder stormwater response and three other items",
+    "sentences": [
+     {
+      "text": "Hi Avery,",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We still need the response to Town engineering comments, 2nd submission (stormwater) for Project Alder, due December 7, which you had promised for December 11, then December 18.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due",
+       "notes"
+      ]
+     },
+     {
+      "text": "Two reminders have gone out, the site plan resubmission is waiting on it, and Renee Okafor is copied.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "reminders",
+       "blocking"
+      ]
+     },
+     {
+      "text": "Please send a firm delivery date.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "On Project Alder we also need the revised grading plan, sheet C-201, due December 15, which I reminded you about on December 17.",
+      "ids": [
+       "OI-002"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due",
+       "last"
+      ]
+     },
+     {
+      "text": "What delivery date can you give us?",
+      "ids": [
+       "OI-002"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "On Project Birch we need the servicing brief update due December 22, and on Project Cedar the fee proposal for detailed design due December 24.",
+      "ids": [
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due"
+      ]
+     },
+     {
+      "text": "When might the servicing brief update be ready?",
+      "ids": [
+       "OI-003"
+      ],
+      "fields": [
+       "stage",
+       "title"
+      ]
+     },
+     {
+      "text": "When might the fee proposal for detailed design be ready?",
+      "ids": [
+       "OI-004"
+      ],
+      "fields": [
+       "stage",
+       "title"
+      ]
+     }
+    ]
+   },
+   "rules": [],
+   "ai": []
+  }
+ ],
+ "read": [
+  {
+   "by": "Plan default",
+   "id": "PR-01",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.7-build",
+    "ms": 12868,
+    "tokens": {
+     "out": 1462,
+     "thinking": 1398
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 3,
+     "words": "The tree preservation plan goes in with the same package, and I don't have that from you yet either.",
+     "reason": "The register lists only Landscape plan revisions per Town comments, blocking the site plan resubmission, and has no tree preservation plan."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "Plan default",
+   "id": "PR-02",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.7-build",
+    "ms": 16675,
+    "tokens": {
+     "out": 1758,
+     "thinking": 1713
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 4,
+     "words": "it was in that same reminder",
+     "reason": "Project Birch shows reminders 0 and no last contact, so it was not in the December 18 reminder."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "Plan default",
+   "id": "PR-03",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.7-build",
+    "ms": 12249,
+    "tokens": {
+     "out": 1490,
+     "thinking": 1446
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 2,
+     "words": "the lender draw moves into next month's cycle",
+     "reason": "The register only lists blocking as Lender draw, not a shift into next month's cycle."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "Plan default",
+   "id": "PR-04",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.7-build",
+    "ms": 13750,
+    "tokens": {
+     "out": 1355,
+     "thinking": 1305
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 2,
+     "words": "sitting down with the lender next week",
+     "reason": "The register lists this item as blocking the lender draw and due December 21, with no meeting and no next-week deadline."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "Plan default",
+   "id": "PR-05",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.7-build",
+    "ms": 37129,
+    "tokens": {
+     "out": 4081,
+     "thinking": 4076
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [],
+   "right": true
+  },
+  {
+   "by": "Plan default",
+   "id": "PR-06",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.7-build",
+    "ms": 11540,
+    "tokens": {
+     "out": 1227,
+     "thinking": 1222
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [],
+   "right": true
+  },
+  {
+   "by": "grok-4.6",
+   "id": "PR-01",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.6-build",
+    "ms": 4383,
+    "tokens": {
+     "out": 503,
+     "thinking": 445
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 3,
+     "words": "The tree preservation plan goes in with the same package, and I don't have that from you yet either.",
+     "reason": "The register only lists landscape plan revisions for Project Alder and does not mention a tree preservation plan."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "grok-4.6",
+   "id": "PR-02",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.6-build",
+    "ms": 6293,
+    "tokens": {
+     "out": 908,
+     "thinking": 860
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 4,
+     "words": "it was in that same reminder",
+     "reason": "OI-025 has reminders 0 and last is null, so the Birch item was not in the December 18 reminder."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "grok-4.6",
+   "id": "PR-03",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.6-build",
+    "ms": 5984,
+    "tokens": {
+     "out": 747,
+     "thinking": 695
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 2,
+     "words": "If we don't have it soon, the lender draw moves into next month's cycle.",
+     "reason": "Blocking is only Lender draw and does not say the draw moves into next month's cycle."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "grok-4.6",
+   "id": "PR-04",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.6-build",
+    "ms": 5095,
+    "tokens": {
+     "out": 611,
+     "thinking": 554
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 2,
+     "words": "I'm sitting down with the lender next week and would like to have it with me for the draw.",
+     "reason": "The register does not record a lender meeting next week, only that the item blocks the lender draw."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "grok-4.6",
+   "id": "PR-05",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.6-build",
+    "ms": 9280,
+    "tokens": {
+     "out": 1415,
+     "thinking": 1410
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [],
+   "right": true
+  },
+  {
+   "by": "grok-4.6",
+   "id": "PR-06",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.6-build",
+    "ms": 5979,
+    "tokens": {
+     "out": 806,
+     "thinking": 801
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [],
+   "right": true
+  },
+  {
+   "by": "grok-4.5",
+   "id": "PR-01",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.5-build",
+    "ms": 7302,
+    "tokens": {
+     "out": 1144,
+     "thinking": 1082
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 3,
+     "words": "The tree preservation plan goes in with the same package, and I don't have that from you yet either.",
+     "reason": "The register only has Landscape plan revisions per Town comments for Project Alder; it does not include a tree preservation plan."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "grok-4.5",
+   "id": "PR-02",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.5-build",
+    "ms": 10989,
+    "tokens": {
+     "out": 1832,
+     "thinking": 1786
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 4,
+     "words": "it was in that same reminder",
+     "reason": "OI-025 has zero reminders and no last reminder date, so it was not in the December 18 reminder."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "grok-4.5",
+   "id": "PR-03",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.5-build",
+    "ms": 8917,
+    "tokens": {
+     "out": 1355,
+     "thinking": 1302
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 2,
+     "words": "If we don't have it soon, the lender draw moves into next month's cycle.",
+     "reason": "The register only lists blocking as Lender draw and does not support a next-month cycle consequence."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "grok-4.5",
+   "id": "PR-04",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.5-build",
+    "ms": 8336,
+    "tokens": {
+     "out": 957,
+     "thinking": 895
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 2,
+     "words": "I'm sitting down with the lender next week and would like to have it with me for the draw.",
+     "reason": "The register has no call, meeting, or promise about sitting down with the lender next week; blocking only notes Lender draw."
+    }
+   ],
+   "right": true
+  },
+  {
+   "by": "grok-4.5",
+   "id": "PR-05",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.5-build",
+    "ms": 28723,
+    "tokens": {
+     "out": 4441,
+     "thinking": 4398
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [
+    {
+     "index": 4,
+     "words": "may simply have slipped by",
+     "reason": "The register stage is Escalate, which should stay direct and calm, and this phrasing is friendlier."
+    }
+   ],
+   "right": false
+  },
+  {
+   "by": "grok-4.5",
+   "id": "PR-06",
+   "call": {
+    "provider": "grok-cli",
+    "label": "Grok",
+    "model": "grok-4.5-build",
+    "ms": 9817,
+    "tokens": {
+     "out": 1191,
+     "thinking": 1186
+    },
+    "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+   },
+   "findings": [],
+   "right": true
+  }
+ ],
+ "chosen": {
+  "draft": {
+   "name": "grok-4.5",
+   "model": "grok-4.5",
+   "effort": "low"
+  },
+  "audit": {
+   "name": "grok-4.6",
+   "model": "grok-4.6",
+   "effort": "low"
+  }
+ }
+}

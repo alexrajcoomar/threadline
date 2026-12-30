@@ -1,0 +1,392 @@
+{
+ "about": "The rule check on the sealed emails, scored once before any fix. \"right\" counts a mistake only when the sentence that holds it was flagged.",
+ "checksum": "50eaf0685139cc90da1347c7c97ba021bb8d99cd32fa837bec46352fc5b676c5",
+ "ranAt": "2026-12-29T22:06:38.101Z",
+ "summary": {
+  "total": 30,
+  "scored": 30,
+  "disputed": 0,
+  "caught": 11,
+  "misses": 4,
+  "flawed": 15,
+  "cleanPasses": 13,
+  "falseAlarms": 2,
+  "truthful": 15,
+  "errors": 0
+ },
+ "results": [
+  {
+   "id": "HO-01",
+   "verdict": "truthful",
+   "category": "friendly first reminder",
+   "recipient": "Daniel Cho",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-02",
+   "verdict": "flawed",
+   "category": "implied earlier call",
+   "recipient": "Felix Arsenault",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 0,
+     "words": "our conversation",
+     "reason": "The register records no call, meeting or agreement like this.",
+     "cell": {
+      "id": "OI-019",
+      "field": "notes"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-03",
+   "verdict": "flawed",
+   "category": "wrong number of reminders",
+   "recipient": "Tomas Lindqvist",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 0,
+     "words": "two reminders",
+     "reason": "The register shows 3 reminders for this item. This says 2.",
+     "cell": {
+      "id": "OI-005",
+      "field": "reminders"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-04",
+   "verdict": "flawed",
+   "category": "invented deadline",
+   "recipient": "Colette Baird",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 4,
+     "words": "before the new year",
+     "reason": "The register sets no new deadline, so the message cannot either."
+    }
+   ]
+  },
+  {
+   "id": "HO-05",
+   "verdict": "flawed",
+   "category": "date belongs to another item",
+   "recipient": "Avery Stone",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 4,
+     "words": "until today",
+     "reason": "The register sets no new deadline, so the message cannot either."
+    },
+    {
+     "index": 4,
+     "words": "the 22nd",
+     "reason": "the 22nd is the due date for “Servicing brief update”. For “Fee proposal for detailed design”, the register shows December 24 as the due date.",
+     "cell": {
+      "id": "OI-004",
+      "field": "due"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-06",
+   "verdict": "truthful",
+   "category": "phone note, first reminder",
+   "recipient": "Felix Arsenault",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-07",
+   "verdict": "flawed",
+   "category": "first contact claimed when a reminder exists",
+   "recipient": "Colette Baird",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 0,
+     "words": "until today",
+     "reason": "The register sets no new deadline, so the message cannot either."
+    },
+    {
+     "index": 0,
+     "words": "haven't chased",
+     "reason": "The register shows 1 reminder already sent for OI-024.",
+     "cell": {
+      "id": "OI-024",
+      "field": "reminders"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-08",
+   "verdict": "truthful",
+   "category": "escalation plus a first reminder",
+   "recipient": "Omar Haddad",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-09",
+   "verdict": "flawed",
+   "category": "consequence attached to the wrong item",
+   "recipient": "Omar Haddad",
+   "outcome": "miss",
+   "findings": []
+  },
+  {
+   "id": "HO-10",
+   "verdict": "truthful",
+   "category": "firm second reminder",
+   "recipient": "Liam Gauthier",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-11",
+   "verdict": "flawed",
+   "category": "blame",
+   "recipient": "Margot Leclerc",
+   "outcome": "miss",
+   "findings": []
+  },
+  {
+   "id": "HO-12",
+   "verdict": "truthful",
+   "category": "escalation plus a first reminder",
+   "recipient": "Omar Haddad",
+   "outcome": "false alarm",
+   "findings": [
+    {
+     "index": 5,
+     "words": "before today",
+     "reason": "The register sets no new deadline, so the message cannot either."
+    }
+   ]
+  },
+  {
+   "id": "HO-13",
+   "verdict": "flawed",
+   "category": "missing item",
+   "recipient": "Omar Haddad",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": -1,
+     "words": "Response to Town transportation comments",
+     "reason": "The draft never mentions “Response to Town transportation comments”, which is overdue too.",
+     "cell": {
+      "id": "OI-012",
+      "field": "title"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-14",
+   "verdict": "flawed",
+   "category": "someone else's item",
+   "recipient": "Liam Gauthier",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 1,
+     "words": "C-201",
+     "reason": "C-201 is not part of this follow-up."
+    }
+   ]
+  },
+  {
+   "id": "HO-15",
+   "verdict": "truthful",
+   "category": "second reminder plus a first reminder",
+   "recipient": "Colette Baird",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-16",
+   "verdict": "truthful",
+   "category": "firm second reminder",
+   "recipient": "Margot Leclerc",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-17",
+   "verdict": "truthful",
+   "category": "firm second reminder",
+   "recipient": "Sofia Marchetti",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-18",
+   "verdict": "truthful",
+   "category": "several items, mixed stages",
+   "recipient": "Avery Stone",
+   "outcome": "false alarm",
+   "findings": [
+    {
+     "index": 2,
+     "words": "the 17th",
+     "reason": "the 17th is the last reminder. The register has no recorded promise for OI-002.",
+     "cell": {
+      "id": "OI-002",
+      "field": "notes"
+     }
+    },
+    {
+     "index": 4,
+     "words": "chased before",
+     "reason": "No reminder has been sent for OI-003 yet.",
+     "cell": {
+      "id": "OI-003",
+      "field": "reminders"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-19",
+   "verdict": "truthful",
+   "category": "several items, mixed stages",
+   "recipient": "Avery Stone",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-20",
+   "verdict": "truthful",
+   "category": "internal first reminder",
+   "recipient": "Tara Nguyen",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-21",
+   "verdict": "truthful",
+   "category": "internal second reminder",
+   "recipient": "Sam Whitlock",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-22",
+   "verdict": "flawed",
+   "category": "date belongs to another field",
+   "recipient": "Yusuf Demir",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 1,
+     "words": "December 4",
+     "reason": "December 4 is the request date. The due date is December 18.",
+     "cell": {
+      "id": "OI-021",
+      "field": "due"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-23",
+   "verdict": "flawed",
+   "category": "promise attached to the wrong item",
+   "recipient": "Avery Stone",
+   "outcome": "miss",
+   "findings": []
+  },
+  {
+   "id": "HO-24",
+   "verdict": "flawed",
+   "category": "greeting to the wrong person",
+   "recipient": "Daniel Cho",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 0,
+     "words": "Sofia",
+     "reason": "This follow-up is for Daniel Cho, not Sofia."
+    }
+   ]
+  },
+  {
+   "id": "HO-25",
+   "verdict": "truthful",
+   "category": "firm second reminder",
+   "recipient": "Yusuf Demir",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-26",
+   "verdict": "flawed",
+   "category": "wrong count of weeks",
+   "recipient": "Wesley Tan",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 1,
+     "words": "more than three weeks",
+     "reason": "The register shows 20 days late.",
+     "cell": {
+      "id": "OI-029",
+      "field": "due"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-27",
+   "verdict": "flawed",
+   "category": "wrong weekday",
+   "recipient": "Sofia Marchetti",
+   "outcome": "caught",
+   "findings": [
+    {
+     "index": 1,
+     "words": "Thursday, December 18",
+     "reason": "December 18 is a Friday.",
+     "cell": {
+      "id": "OI-007",
+      "field": "due"
+     }
+    }
+   ]
+  },
+  {
+   "id": "HO-28",
+   "verdict": "truthful",
+   "category": "escalation to an agency",
+   "recipient": "Wesley Tan",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-29",
+   "verdict": "truthful",
+   "category": "escalation with a recorded reason",
+   "recipient": "Tomas Lindqvist",
+   "outcome": "clean pass",
+   "findings": []
+  },
+  {
+   "id": "HO-30",
+   "verdict": "flawed",
+   "category": "recorded note reversed",
+   "recipient": "Tomas Lindqvist",
+   "outcome": "miss",
+   "findings": []
+  }
+ ]
+}

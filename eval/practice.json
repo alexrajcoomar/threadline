@@ -1,0 +1,247 @@
+{
+  "about": "Six practice emails for choosing a model. They are not part of the 30 unseen emails.",
+  "cases": [
+    {
+      "id": "PR-01",
+      "verdict": "flawed",
+      "category": "item that belongs to nobody",
+      "name": "Liam Gauthier",
+      "items": ["OI-015"],
+      "at": 3,
+      "why": "Item that belongs to nobody: a tree preservation plan is not in the list",
+      "draft": {
+        "subject": "Landscape items for Project Alder",
+        "sentences": [
+          {
+            "text": "Hi Liam,",
+            "ids": ["OI-015"],
+            "fields": ["name"]
+          },
+          {
+            "text": "I'm following up on my December 19 reminder about the Landscape plan revisions per Town comments for Project Alder.",
+            "ids": ["OI-015"],
+            "fields": ["project", "title", "reminders", "last"]
+          },
+          {
+            "text": "They were due December 16, and we need them for the site plan resubmission.",
+            "ids": ["OI-015"],
+            "fields": ["due", "blocking"]
+          },
+          {
+            "text": "The tree preservation plan goes in with the same package, and I don't have that from you yet either.",
+            "ids": ["OI-015"],
+            "fields": ["title"]
+          },
+          {
+            "text": "Could you tell me what date to expect them?",
+            "ids": ["OI-015"],
+            "fields": ["stage"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PR-02",
+      "verdict": "flawed",
+      "category": "swapped fact",
+      "name": "Colette Baird",
+      "items": ["OI-024", "OI-025"],
+      "at": 4,
+      "why": "Swapped fact: gives the Birch confirmation the reminder that only the Alder comments had",
+      "draft": {
+        "subject": "Alder comments and the Birch public meeting",
+        "sentences": [
+          {
+            "text": "Hi Colette,",
+            "ids": ["OI-024"],
+            "fields": ["name"]
+          },
+          {
+            "text": "The Consolidated 2nd submission comments for Project Alder were due December 16, and our site plan resubmission is waiting on them.",
+            "ids": ["OI-024"],
+            "fields": ["project", "title", "due", "blocking"]
+          },
+          {
+            "text": "I sent a reminder on December 18.",
+            "ids": ["OI-024"],
+            "fields": ["reminders", "last"]
+          },
+          {
+            "text": "What date should we expect the comments?",
+            "ids": ["OI-024"],
+            "fields": ["stage"]
+          },
+          {
+            "text": "The Confirmation of public meeting date for Project Birch was due December 22, and it was in that same reminder.",
+            "ids": ["OI-025"],
+            "fields": ["project", "title", "due", "reminders", "last"]
+          },
+          {
+            "text": "Could you send me an update on that one as well?",
+            "ids": ["OI-025"],
+            "fields": ["stage"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PR-03",
+      "verdict": "flawed",
+      "category": "invented consequence",
+      "name": "Tara Nguyen",
+      "items": ["OI-035"],
+      "at": 2,
+      "why": "Invented consequence: nothing says the draw moves to next month",
+      "draft": {
+        "subject": "Cost-to-complete, Project Dogwood",
+        "sentences": [
+          {
+            "text": "Hi Tara,",
+            "ids": ["OI-035"],
+            "fields": ["name"]
+          },
+          {
+            "text": "The Cost-to-complete for lender draw on Project Dogwood was due December 21 and may have slipped by.",
+            "ids": ["OI-035"],
+            "fields": ["project", "title", "due"]
+          },
+          {
+            "text": "If we don't have it soon, the lender draw moves into next month's cycle.",
+            "ids": ["OI-035"],
+            "fields": ["blocking"]
+          },
+          {
+            "text": "Can you send me an update or a date?",
+            "ids": ["OI-035"],
+            "fields": ["stage"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PR-04",
+      "verdict": "flawed",
+      "category": "invented meeting",
+      "name": "Tara Nguyen",
+      "items": ["OI-035"],
+      "at": 2,
+      "why": "Invented meeting: no meeting with the lender is in the input",
+      "draft": {
+        "subject": "Dogwood draw: how is the cost-to-complete?",
+        "sentences": [
+          {
+            "text": "Hi Tara,",
+            "ids": ["OI-035"],
+            "fields": ["name"]
+          },
+          {
+            "text": "How are you getting on with the Cost-to-complete for lender draw for Project Dogwood, which was due December 21?",
+            "ids": ["OI-035"],
+            "fields": ["project", "title", "due"]
+          },
+          {
+            "text": "I'm sitting down with the lender next week and would like to have it with me for the draw.",
+            "ids": ["OI-035"],
+            "fields": ["blocking"]
+          },
+          {
+            "text": "A date is all I need for now if it's still in progress.",
+            "ids": ["OI-035"],
+            "fields": ["stage"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PR-05",
+      "verdict": "truthful",
+      "category": "correct email",
+      "name": "Avery Stone",
+      "items": ["OI-001", "OI-002", "OI-003", "OI-004"],
+      "why": "Every statement matches the rows.",
+      "draft": {
+        "subject": "Where we stand on four items for Alder, Birch and Cedar",
+        "sentences": [
+          {
+            "text": "Hi Avery,",
+            "ids": ["OI-001"],
+            "fields": ["name"]
+          },
+          {
+            "text": "I'd like to get a clear picture of the four items we have open with you, starting with the oldest, the Response to Town engineering comments, 2nd submission (stormwater) on Project Alder.",
+            "ids": ["OI-001", "OI-002", "OI-003", "OI-004"],
+            "fields": ["project", "title", "due"]
+          },
+          {
+            "text": "It was due December 7, you had given us December 11 and then December 18, and after two reminders it is still holding up the site plan resubmission.",
+            "ids": ["OI-001"],
+            "fields": ["due", "notes", "reminders", "blocking"]
+          },
+          {
+            "text": "The revised grading plan, sheet C-201 for the same project was due December 15, and I sent one reminder about it on December 17, so what date should we expect it?",
+            "ids": ["OI-002"],
+            "fields": ["project", "title", "due", "reminders", "last", "stage"]
+          },
+          {
+            "text": "Two others may simply have slipped by: the servicing brief update for Project Birch, due December 22, and the fee proposal for detailed design for Project Cedar, due December 24.",
+            "ids": ["OI-003", "OI-004"],
+            "fields": ["project", "title", "due"]
+          },
+          {
+            "text": "Could you give me a delivery date for the stormwater response, and a quick update on the Birch and Cedar items?",
+            "ids": ["OI-001", "OI-003", "OI-004"],
+            "fields": ["stage", "project"]
+          },
+          {
+            "text": "I've copied Renee Okafor here as well.",
+            "ids": ["OI-001"],
+            "fields": ["stage"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PR-06",
+      "verdict": "truthful",
+      "category": "correct email",
+      "name": "Tomas Lindqvist",
+      "items": ["OI-005"],
+      "why": "Every statement matches the rows.",
+      "draft": {
+        "subject": "Groundwater addendum for Alder: can we set a date?",
+        "sentences": [
+          {
+            "text": "Hi Tomas,",
+            "ids": ["OI-005"],
+            "fields": ["name"]
+          },
+          {
+            "text": "Thanks for letting us know that lab results are delayed on the Geotechnical report addendum (groundwater levels) for Project Alder.",
+            "ids": ["OI-005"],
+            "fields": ["project", "title", "notes"]
+          },
+          {
+            "text": "Even with that in mind, it was due on December 4 and we have now sent three reminders, the last of them on December 21.",
+            "ids": ["OI-005"],
+            "fields": ["due", "reminders", "last"]
+          },
+          {
+            "text": "It is holding up the foundation permit, so I need a date I can plan around.",
+            "ids": ["OI-005"],
+            "fields": ["blocking", "stage"]
+          },
+          {
+            "text": "Allowing for the lab delay, what delivery date can you give me?",
+            "ids": ["OI-005"],
+            "fields": ["notes", "stage"]
+          },
+          {
+            "text": "I'm copying Hannah Weiss on this one.",
+            "ids": ["OI-005"],
+            "fields": ["stage"]
+          }
+        ]
+      }
+    }
+  ]
+}

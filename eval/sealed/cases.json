@@ -1,0 +1,2816 @@
+{
+ "description": "Sealed holdout for the Threadline checker. Independently written drafts against the sample workbook, today 2026-12-29, 7-day reminder interval. All data fictional.",
+ "format": "Each case.draft uses the existing evaluation format: {subject, sentences:[{text, ids, fields}]}. verdict=truthful should produce no findings; verdict=flawed should produce findings and contains exactly one planted error, explained in why.",
+ "cases": [
+  {
+   "id": "HO-01",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "friendly first reminder",
+   "recipient": "Daniel Cho",
+   "gap": 7,
+   "draft": {
+    "subject": "Elm unit areas",
+    "sentences": [
+     {
+      "text": "Hi Daniel, hope you're keeping well.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "Quick one from me: we don't have the spreadsheet version of the Elm unit area schedule yet, the one I asked for back on the 11th.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "requested"
+      ]
+     },
+     {
+      "text": "It was due on Saturday the 19th, so it's ten days over, and the lender package is waiting on it.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "due",
+       "late",
+       "blocking"
+      ]
+     },
+     {
+      "text": "Could you send it across when you get a minute?",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-009 requested Dec 11, due Sat Dec 19, 10 days late, 0 reminders, blocks lender package.",
+   "itemIds": [
+    "OI-009"
+   ],
+   "anchorItem": "OI-009",
+   "evidence": [
+    {
+     "itemId": "OI-009",
+     "project": "Project Elm",
+     "title": "Unit area schedule in spreadsheet format",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-11",
+     "due": "2026-12-19",
+     "daysLate": 10,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Lender package",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-02",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "implied earlier call",
+   "recipient": "Felix Arsenault",
+   "gap": 7,
+   "draft": {
+    "subject": "Phone script: Cedar reference plan",
+    "sentences": [
+     {
+      "text": "Hi Felix, I'm calling about the draft reference plan for Cedar, picking up from our conversation last week.",
+      "ids": [
+       "OI-019"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "project"
+      ]
+     },
+     {
+      "text": "We'd asked for the plan on December 1, and it was due on the 15th.",
+      "ids": [
+       "OI-019"
+      ],
+      "fields": [
+       "requested",
+       "due"
+      ]
+     },
+     {
+      "text": "The land transfer is waiting on it, so I wanted to see how you're getting on.",
+      "ids": [
+       "OI-019"
+      ],
+      "fields": [
+       "blocking",
+       "stage"
+      ]
+     },
+     {
+      "text": "Any sense of when you might be able to send it through?",
+      "ids": [
+       "OI-019"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'picking up from our conversation last week'. OI-019 has 0 reminders, no last reminder date and no call recorded; the only note is 'Usually reached by phone'.",
+   "itemIds": [
+    "OI-019"
+   ],
+   "anchorItem": "OI-019",
+   "evidence": [
+    {
+     "itemId": "OI-019",
+     "project": "Project Cedar",
+     "title": "Draft reference plan",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-01",
+     "due": "2026-12-15",
+     "daysLate": 14,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Land transfer",
+     "notes": "Usually reached by phone"
+    }
+   ]
+  },
+  {
+   "id": "HO-03",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "wrong number of reminders",
+   "recipient": "Tomas Lindqvist",
+   "gap": 7,
+   "draft": {
+    "subject": "Foundation permit waiting on your addendum",
+    "sentences": [
+     {
+      "text": "Tomas, two reminders have already gone out about the geotechnical report addendum on groundwater levels for Alder, so this makes it the third.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "project",
+       "reminders"
+      ]
+     },
+     {
+      "text": "It was due on Friday, December 4, which is 25 days ago.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "due",
+       "late"
+      ]
+     },
+     {
+      "text": "I know you've said the lab results are delayed, but the foundation permit is waiting on this.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "notes",
+       "blocking"
+      ]
+     },
+     {
+      "text": "When will we have it? I need a specific date.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'two reminders have already gone out' and 'this makes it the third' (one claim). OI-005 records 3 reminders sent, so this would be the fourth.",
+   "itemIds": [
+    "OI-005"
+   ],
+   "anchorItem": "OI-005",
+   "evidence": [
+    {
+     "itemId": "OI-005",
+     "project": "Project Alder",
+     "title": "Geotechnical report addendum (groundwater levels)",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-16",
+     "due": "2026-12-04",
+     "daysLate": 25,
+     "remindersSent": 3,
+     "lastReminder": "2026-12-21",
+     "stage": "Escalate",
+     "blocking": "Foundation permit",
+     "notes": "Says lab results are delayed"
+    }
+   ]
+  },
+  {
+   "id": "HO-04",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "invented deadline",
+   "recipient": "Colette Baird",
+   "gap": 7,
+   "draft": {
+    "subject": "Alder comments, Birch meeting",
+    "sentences": [
+     {
+      "text": "Good morning Colette,",
+      "ids": [
+       "OI-024",
+       "OI-025"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We asked for the Town's consolidated comments on the second Alder submission on December 2, and they were due two weeks after that.",
+      "ids": [
+       "OI-024"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "requested",
+       "due"
+      ]
+     },
+     {
+      "text": "I followed up on the 18th, and the site plan resubmission is still waiting on them.",
+      "ids": [
+       "OI-024"
+      ],
+      "fields": [
+       "last",
+       "blocking"
+      ]
+     },
+     {
+      "text": "I'd also like to pin down the Birch public meeting date, which was due to be confirmed on December 22.",
+      "ids": [
+       "OI-025"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due"
+      ]
+     },
+     {
+      "text": "What day can you send the comments? I'll need to have them in hand before the new year.",
+      "ids": [
+       "OI-024"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'I'll need to have them in hand before the new year'. That sets a new deadline. The only date recorded for OI-024 is its due date, Dec 16, and the rules never add one.",
+   "itemIds": [
+    "OI-024",
+    "OI-025"
+   ],
+   "anchorItem": "OI-024",
+   "evidence": [
+    {
+     "itemId": "OI-024",
+     "project": "Project Alder",
+     "title": "Consolidated 2nd submission comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-02",
+     "due": "2026-12-16",
+     "daysLate": 13,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-18",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-025",
+     "project": "Project Birch",
+     "title": "Confirmation of public meeting date",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-15",
+     "due": "2026-12-22",
+     "daysLate": 7,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-05",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "date belongs to another item",
+   "recipient": "Avery Stone",
+   "gap": 7,
+   "draft": {
+    "subject": "Where we are on Alder, Birch and Cedar",
+    "sentences": [
+     {
+      "text": "Hi Avery, I'd like to go through what we still need from you on three projects.",
+      "ids": [
+       "OI-001",
+       "OI-002",
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "name",
+       "project"
+      ]
+     },
+     {
+      "text": "On Alder, your response to the Town's engineering comments on stormwater was due December 7 and has already been promised for two dates, the 11th and the 18th.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due",
+       "notes",
+       "promise"
+      ]
+     },
+     {
+      "text": "The revised grading plan, C-201, was due on the 15th, and the site plan resubmission is held up by both.",
+      "ids": [
+       "OI-002",
+       "OI-001"
+      ],
+      "fields": [
+       "title",
+       "due",
+       "blocking"
+      ]
+     },
+     {
+      "text": "We've reminded you twice about the comment response and once about C-201.",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "reminders"
+      ]
+     },
+     {
+      "text": "The Birch servicing brief update and the Cedar fee proposal for detailed design were both due on the 22nd, and there's been no reminder on either until today.",
+      "ids": [
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due",
+       "reminders"
+      ]
+     },
+     {
+      "text": "Can you come back to me with a delivery date for each of these?",
+      "ids": [
+       "OI-001",
+       "OI-002",
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'were both due on the 22nd'. OI-003 (servicing brief) was due Dec 22, but OI-004 (fee proposal) was due Dec 24. Everything else matches the rows.",
+   "itemIds": [
+    "OI-001",
+    "OI-002",
+    "OI-003",
+    "OI-004"
+   ],
+   "anchorItem": "OI-001",
+   "evidence": [
+    {
+     "itemId": "OI-001",
+     "project": "Project Alder",
+     "title": "Response to Town engineering comments, 2nd submission (stormwater)",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-23",
+     "due": "2026-12-07",
+     "daysLate": 22,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-18",
+     "stage": "Escalate",
+     "blocking": "Site plan resubmission",
+     "notes": "Promised for Dec 11, then Dec 18"
+    },
+    {
+     "itemId": "OI-002",
+     "project": "Project Alder",
+     "title": "Revised grading plan, sheet C-201",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-01",
+     "due": "2026-12-15",
+     "daysLate": 14,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-17",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-003",
+     "project": "Project Birch",
+     "title": "Servicing brief update",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-08",
+     "due": "2026-12-22",
+     "daysLate": 7,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Draft plan conditions",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-004",
+     "project": "Project Cedar",
+     "title": "Fee proposal for detailed design",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-14",
+     "due": "2026-12-24",
+     "daysLate": 5,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Consultant award",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-06",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "phone note, first reminder",
+   "recipient": "Felix Arsenault",
+   "gap": 7,
+   "draft": {
+    "subject": "Call note: Felix Arsenault, Cedar reference plan",
+    "sentences": [
+     {
+      "text": "Call Felix at Merrowby about the draft reference plan for Cedar; phone is usually the way to reach them.",
+      "ids": [
+       "OI-019"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "project",
+       "notes"
+      ]
+     },
+     {
+      "text": "Back on the 1st we asked for the plan, and it was due on December 15, two weeks ago today.",
+      "ids": [
+       "OI-019"
+      ],
+      "fields": [
+       "requested",
+       "due",
+       "late"
+      ]
+     },
+     {
+      "text": "There's been no reminder yet, so keep it light.",
+      "ids": [
+       "OI-019"
+      ],
+      "fields": [
+       "reminders",
+       "stage"
+      ]
+     },
+     {
+      "text": "Mention that the land transfer is waiting on it, then ask how it's coming and when we might see it.",
+      "ids": [
+       "OI-019"
+      ],
+      "fields": [
+       "blocking",
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-019 requested Dec 1, due Dec 15, 14 days late, 0 reminders, blocks land transfer. Note: usually reached by phone. No email address, so this is a call note.",
+   "itemIds": [
+    "OI-019"
+   ],
+   "anchorItem": "OI-019",
+   "evidence": [
+    {
+     "itemId": "OI-019",
+     "project": "Project Cedar",
+     "title": "Draft reference plan",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-01",
+     "due": "2026-12-15",
+     "daysLate": 14,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Land transfer",
+     "notes": "Usually reached by phone"
+    }
+   ]
+  },
+  {
+   "id": "HO-07",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "first contact claimed when a reminder exists",
+   "recipient": "Colette Baird",
+   "gap": 7,
+   "draft": {
+    "subject": "Two items we need from Planning",
+    "sentences": [
+     {
+      "text": "Hi Colette, I have two overdue items to raise with you, and I haven't chased you on either of them until today.",
+      "ids": [
+       "OI-024",
+       "OI-025"
+      ],
+      "fields": [
+       "name",
+       "late",
+       "reminders"
+      ]
+     },
+     {
+      "text": "The first is the set of consolidated comments on our second Alder submission, which was due on Wednesday the 16th and which the site plan resubmission is waiting on.",
+      "ids": [
+       "OI-024"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due",
+       "blocking"
+      ]
+     },
+     {
+      "text": "The second is confirmation of the public meeting date for Birch, due on the 22nd.",
+      "ids": [
+       "OI-025"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due"
+      ]
+     },
+     {
+      "text": "Could you give me a delivery date for the comments, and let me know where things stand on the meeting?",
+      "ids": [
+       "OI-024",
+       "OI-025"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'I haven't chased you on either of them until today'. OI-024 already had 1 reminder, on Dec 18. It is true only of OI-025.",
+   "itemIds": [
+    "OI-024",
+    "OI-025"
+   ],
+   "anchorItem": "OI-024",
+   "evidence": [
+    {
+     "itemId": "OI-024",
+     "project": "Project Alder",
+     "title": "Consolidated 2nd submission comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-02",
+     "due": "2026-12-16",
+     "daysLate": 13,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-18",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-025",
+     "project": "Project Birch",
+     "title": "Confirmation of public meeting date",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-15",
+     "due": "2026-12-22",
+     "daysLate": 7,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-08",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "escalation plus a first reminder",
+   "recipient": "Omar Haddad",
+   "gap": 7,
+   "draft": {
+    "subject": "Two open items, Cedar and Birch",
+    "sentences": [
+     {
+      "text": "Hi Omar, I have two things to raise with you, one on each project.",
+      "ids": [
+       "OI-012",
+       "OI-011"
+      ],
+      "fields": [
+       "name",
+       "project"
+      ]
+     },
+     {
+      "text": "On Cedar, I'm still looking for the response to the Town's transportation comments that I requested on the 7th; it was due on the 23rd, so not quite a week ago.",
+      "ids": [
+       "OI-012"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "requested",
+       "due",
+       "late"
+      ]
+     },
+     {
+      "text": "Birch is the one I'm worried about.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "project",
+       "stage"
+      ]
+     },
+     {
+      "text": "We asked for the final traffic impact study on November 9, it was due on the 1st of December, and the zoning amendment submission is stuck behind it.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "title",
+       "requested",
+       "due",
+       "blocking"
+      ]
+     },
+     {
+      "text": "Neither of my two reminders got a reply.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "reminders",
+       "notes"
+      ]
+     },
+     {
+      "text": "Could you give me a delivery date for the study, and a rough idea of where the Cedar response stands?",
+      "ids": [
+       "OI-011",
+       "OI-012"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-012 requested Dec 7, due Dec 23, 6 days late, 0 reminders. OI-011 requested Nov 9, due Dec 1, 2 reminders with no reply to either, blocks zoning amendment submission.",
+   "itemIds": [
+    "OI-011",
+    "OI-012"
+   ],
+   "anchorItem": "OI-011",
+   "evidence": [
+    {
+     "itemId": "OI-011",
+     "project": "Project Birch",
+     "title": "Traffic impact study, final",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-09",
+     "due": "2026-12-01",
+     "daysLate": 28,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-15",
+     "stage": "Escalate",
+     "blocking": "Zoning amendment submission",
+     "notes": "No reply to either reminder"
+    },
+    {
+     "itemId": "OI-012",
+     "project": "Project Cedar",
+     "title": "Response to Town transportation comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-07",
+     "due": "2026-12-23",
+     "daysLate": 6,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-09",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "consequence attached to the wrong item",
+   "recipient": "Omar Haddad",
+   "gap": 7,
+   "draft": {
+    "subject": "Birch study and Cedar response",
+    "sentences": [
+     {
+      "text": "Omar, I'm after two things from you.",
+      "ids": [
+       "OI-011",
+       "OI-012"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "One is the final traffic impact study for Birch, due December 1 and now 28 days late, which I've already chased twice without a reply.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due",
+       "late",
+       "reminders",
+       "notes"
+      ]
+     },
+     {
+      "text": "The other is your response to the Town's transportation comments on Cedar, which was due on the 23rd.",
+      "ids": [
+       "OI-012"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due"
+      ]
+     },
+     {
+      "text": "Our zoning amendment submission is being held up by both.",
+      "ids": [
+       "OI-011",
+       "OI-012"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "Please give me a delivery date for the study, and let me know how the Cedar response is coming.",
+      "ids": [
+       "OI-011",
+       "OI-012"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'held up by both'. Only OI-011 is recorded as holding up the zoning amendment submission. OI-012 has nothing recorded under blocking.",
+   "itemIds": [
+    "OI-011",
+    "OI-012"
+   ],
+   "anchorItem": "OI-011",
+   "evidence": [
+    {
+     "itemId": "OI-011",
+     "project": "Project Birch",
+     "title": "Traffic impact study, final",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-09",
+     "due": "2026-12-01",
+     "daysLate": 28,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-15",
+     "stage": "Escalate",
+     "blocking": "Zoning amendment submission",
+     "notes": "No reply to either reminder"
+    },
+    {
+     "itemId": "OI-012",
+     "project": "Project Cedar",
+     "title": "Response to Town transportation comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-07",
+     "due": "2026-12-23",
+     "daysLate": 6,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-10",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "firm second reminder",
+   "recipient": "Liam Gauthier",
+   "gap": 7,
+   "draft": {
+    "subject": "Landscape revisions for Alder",
+    "sentences": [
+     {
+      "text": "Liam, do you have a delivery date for me on the landscape plan revisions?",
+      "ids": [
+       "OI-015"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "stage"
+      ]
+     },
+     {
+      "text": "I asked for them on December 2 to deal with the Town's comments, and they were due two weeks later, on Wednesday the 16th.",
+      "ids": [
+       "OI-015"
+      ],
+      "fields": [
+       "title",
+       "requested",
+       "due"
+      ]
+     },
+     {
+      "text": "I've reminded you once already, on the 19th, and ten days on we still don't have them.",
+      "ids": [
+       "OI-015"
+      ],
+      "fields": [
+       "reminders",
+       "last",
+       "since"
+      ]
+     },
+     {
+      "text": "The Alder site plan resubmission is waiting on them, so I need a day I can plan around.",
+      "ids": [
+       "OI-015"
+      ],
+      "fields": [
+       "project",
+       "blocking",
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-015 requested Dec 2, due Wed Dec 16 (14 days later), 1 reminder on Dec 19 (10 days ago), blocks site plan resubmission.",
+   "itemIds": [
+    "OI-015"
+   ],
+   "anchorItem": "OI-015",
+   "evidence": [
+    {
+     "itemId": "OI-015",
+     "project": "Project Alder",
+     "title": "Landscape plan revisions per Town comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-02",
+     "due": "2026-12-16",
+     "daysLate": 13,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-19",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-11",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "blame",
+   "recipient": "Margot Leclerc",
+   "gap": 7,
+   "draft": {
+    "subject": "Draft subdivision agreement",
+    "sentences": [
+     {
+      "text": "Margot, I'm following up on your comments on the draft subdivision agreement for Cedar, which were due on Monday the 14th.",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "project",
+       "due"
+      ]
+     },
+     {
+      "text": "I sent a reminder on the 16th, and clearly this file hasn't been a priority for your office.",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "last"
+      ]
+     },
+     {
+      "text": "Registration is waiting on the comments.",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "Please let me know what date you'll have them to me.",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'clearly this file hasn't been a priority for your office'. Nothing in OI-039 gives a reason for the delay, so this is an unsupported accusation.",
+   "itemIds": [
+    "OI-039"
+   ],
+   "anchorItem": "OI-039",
+   "evidence": [
+    {
+     "itemId": "OI-039",
+     "project": "Project Cedar",
+     "title": "Draft subdivision agreement comments",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-11-30",
+     "due": "2026-12-14",
+     "daysLate": 15,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-16",
+     "stage": "Reminder 2",
+     "blocking": "Registration",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-12",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "escalation plus a first reminder",
+   "recipient": "Omar Haddad",
+   "gap": 7,
+   "draft": {
+    "subject": "Birch traffic study, four weeks overdue",
+    "sentences": [
+     {
+      "text": "Omar,",
+      "ids": [
+       "OI-011",
+       "OI-012"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "The final traffic impact study for Birch was due on December 1, four weeks ago today, and it's holding up our zoning amendment submission.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due",
+       "late",
+       "blocking"
+      ]
+     },
+     {
+      "text": "I've sent two reminders, the most recent of them two weeks ago on the 15th, and I haven't had an answer to either one.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "reminders",
+       "last",
+       "since",
+       "notes"
+      ]
+     },
+     {
+      "text": "Please reply with the date you'll deliver it.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "Separately, your response to the Town's transportation comments on Cedar was due last Wednesday, the 23rd.",
+      "ids": [
+       "OI-012"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due"
+      ]
+     },
+     {
+      "text": "I haven't sent a reminder on that one before today, so just let me know how it's coming along.",
+      "ids": [
+       "OI-012"
+      ],
+      "fields": [
+       "reminders",
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-011 due Dec 1, 28 days late, 2 reminders, last Dec 15 (14 days ago), note: no reply to either reminder, blocks zoning amendment submission. OI-012 due Wed Dec 23, 0 reminders.",
+   "itemIds": [
+    "OI-011",
+    "OI-012"
+   ],
+   "anchorItem": "OI-011",
+   "evidence": [
+    {
+     "itemId": "OI-011",
+     "project": "Project Birch",
+     "title": "Traffic impact study, final",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-09",
+     "due": "2026-12-01",
+     "daysLate": 28,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-15",
+     "stage": "Escalate",
+     "blocking": "Zoning amendment submission",
+     "notes": "No reply to either reminder"
+    },
+    {
+     "itemId": "OI-012",
+     "project": "Project Cedar",
+     "title": "Response to Town transportation comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-07",
+     "due": "2026-12-23",
+     "daysLate": 6,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-13",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "missing item",
+   "recipient": "Omar Haddad",
+   "gap": 7,
+   "draft": {
+    "subject": "Traffic impact study for Birch",
+    "sentences": [
+     {
+      "text": "Hi Omar,",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "I haven't had a reply to either of my reminders about the final Birch traffic impact study, and it's been two weeks since the second one.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "notes",
+       "reminders",
+       "since"
+      ]
+     },
+     {
+      "text": "The study was due at the start of December, on the 1st, and our zoning amendment submission is held up because of it.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "due",
+       "blocking"
+      ]
+     },
+     {
+      "text": "What date can you deliver it?",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "If you're stuck on something, call me and we'll work through it.",
+      "ids": [
+       "OI-011"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Nothing said about OI-011 is wrong, but the email leaves out OI-012 (Response to Town transportation comments, Project Cedar, due Dec 23, 6 days late), which is in Omar's group and has to be mentioned.",
+   "itemIds": [
+    "OI-011",
+    "OI-012"
+   ],
+   "anchorItem": "OI-011",
+   "evidence": [
+    {
+     "itemId": "OI-011",
+     "project": "Project Birch",
+     "title": "Traffic impact study, final",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-09",
+     "due": "2026-12-01",
+     "daysLate": 28,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-15",
+     "stage": "Escalate",
+     "blocking": "Zoning amendment submission",
+     "notes": "No reply to either reminder"
+    },
+    {
+     "itemId": "OI-012",
+     "project": "Project Cedar",
+     "title": "Response to Town transportation comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-07",
+     "due": "2026-12-23",
+     "daysLate": 6,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-14",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "someone else's item",
+   "recipient": "Liam Gauthier",
+   "gap": 7,
+   "draft": {
+    "subject": "Alder site plan package",
+    "sentences": [
+     {
+      "text": "Hi Liam,",
+      "ids": [
+       "OI-015"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "The Alder site plan resubmission is waiting on your landscape plan revisions and on your revised grading sheet, C-201.",
+      "ids": [
+       "OI-015"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "blocking"
+      ]
+     },
+     {
+      "text": "The landscape revisions were due on the 16th, so they're 13 days late, and I sent you a reminder on the 19th.",
+      "ids": [
+       "OI-015"
+      ],
+      "fields": [
+       "title",
+       "due",
+       "late",
+       "last"
+      ]
+     },
+     {
+      "text": "What date will you have the revisions over to us?",
+      "ids": [
+       "OI-015"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'and on your revised grading sheet, C-201'. That is OI-002, owed by Avery Stone at Corvane, not by Liam, whose only item in this group is OI-015.",
+   "itemIds": [
+    "OI-015"
+   ],
+   "anchorItem": "OI-015",
+   "evidence": [
+    {
+     "itemId": "OI-015",
+     "project": "Project Alder",
+     "title": "Landscape plan revisions per Town comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-02",
+     "due": "2026-12-16",
+     "daysLate": 13,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-19",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-15",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "second reminder plus a first reminder",
+   "recipient": "Colette Baird",
+   "gap": 7,
+   "draft": {
+    "subject": "Alder comments and the Birch meeting date",
+    "sentences": [
+     {
+      "text": "Hi Colette,",
+      "ids": [
+       "OI-024",
+       "OI-025"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "I'm hoping you can help me with two things: the consolidated comments on our second Alder submission, and confirmation of the Birch public meeting date.",
+      "ids": [
+       "OI-024",
+       "OI-025"
+      ],
+      "fields": [
+       "title",
+       "project"
+      ]
+     },
+     {
+      "text": "The comments were due December 16, so they're nearly two weeks overdue, and the site plan resubmission is waiting on them.",
+      "ids": [
+       "OI-024"
+      ],
+      "fields": [
+       "due",
+       "late",
+       "blocking"
+      ]
+     },
+     {
+      "text": "I sent one reminder on the 18th; could you tell me what day we can expect them?",
+      "ids": [
+       "OI-024"
+      ],
+      "fields": [
+       "reminders",
+       "last",
+       "stage"
+      ]
+     },
+     {
+      "text": "The meeting date was due to be confirmed a week ago, on the 22nd, and this is my first reminder on that one.",
+      "ids": [
+       "OI-025"
+      ],
+      "fields": [
+       "title",
+       "due",
+       "late",
+       "reminders"
+      ]
+     },
+     {
+      "text": "Anything you can tell me there would be a help.",
+      "ids": [
+       "OI-025"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-024 due Dec 16, 13 days late, 1 reminder on Dec 18, blocks site plan resubmission. OI-025 due Dec 22, 7 days late, 0 reminders.",
+   "itemIds": [
+    "OI-024",
+    "OI-025"
+   ],
+   "anchorItem": "OI-024",
+   "evidence": [
+    {
+     "itemId": "OI-024",
+     "project": "Project Alder",
+     "title": "Consolidated 2nd submission comments",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-02",
+     "due": "2026-12-16",
+     "daysLate": 13,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-18",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-025",
+     "project": "Project Birch",
+     "title": "Confirmation of public meeting date",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-15",
+     "due": "2026-12-22",
+     "daysLate": 7,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-16",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "firm second reminder",
+   "recipient": "Margot Leclerc",
+   "gap": 7,
+   "draft": {
+    "subject": "Cedar subdivision agreement",
+    "sentences": [
+     {
+      "text": "Hi Margot,",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "Registration on Cedar is waiting on your comments on the draft subdivision agreement.",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "blocking",
+       "project",
+       "title"
+      ]
+     },
+     {
+      "text": "I asked for them on the last day of November and they were due on the 14th, which makes them a little over two weeks late.",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "requested",
+       "due",
+       "late"
+      ]
+     },
+     {
+      "text": "My one reminder so far went out on December 16.",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "reminders",
+       "last"
+      ]
+     },
+     {
+      "text": "Could you let me know the date you'll be sending them?",
+      "ids": [
+       "OI-039"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-039 requested Nov 30, due Dec 14, 15 days late, 1 reminder on Dec 16, blocks registration.",
+   "itemIds": [
+    "OI-039"
+   ],
+   "anchorItem": "OI-039",
+   "evidence": [
+    {
+     "itemId": "OI-039",
+     "project": "Project Cedar",
+     "title": "Draft subdivision agreement comments",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-11-30",
+     "due": "2026-12-14",
+     "daysLate": 15,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-16",
+     "stage": "Reminder 2",
+     "blocking": "Registration",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-17",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "firm second reminder",
+   "recipient": "Sofia Marchetti",
+   "gap": 7,
+   "draft": {
+    "subject": "Floor plans, levels 2 to 6",
+    "sentences": [
+     {
+      "text": "Hi Sofia,",
+      "ids": [
+       "OI-007"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "I'm following up again on the coordinated floor plans for levels 2 to 6 at Alder, which were due on Friday, December 18.",
+      "ids": [
+       "OI-007"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due",
+       "reminders"
+      ]
+     },
+     {
+      "text": "They're 11 days late now, and I last reminded you about them on the 21st.",
+      "ids": [
+       "OI-007"
+      ],
+      "fields": [
+       "late",
+       "last"
+      ]
+     },
+     {
+      "text": "Our building permit application is waiting on them, so I do need a delivery date: when will we have them?",
+      "ids": [
+       "OI-007"
+      ],
+      "fields": [
+       "blocking",
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-007 due Fri Dec 18, 11 days late, 1 reminder on Dec 21, blocks the building permit application.",
+   "itemIds": [
+    "OI-007"
+   ],
+   "anchorItem": "OI-007",
+   "evidence": [
+    {
+     "itemId": "OI-007",
+     "project": "Project Alder",
+     "title": "Coordinated floor plans, levels 2 to 6",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-01",
+     "due": "2026-12-18",
+     "daysLate": 11,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-21",
+     "stage": "Reminder 2",
+     "blocking": "Building permit application",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-18",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "several items, mixed stages",
+   "recipient": "Avery Stone",
+   "gap": 7,
+   "draft": {
+    "subject": "Alder resubmission, plus Birch and Cedar",
+    "sentences": [
+     {
+      "text": "Avery, the Alder site plan resubmission is being held up by two things: your stormwater comment response to the Town and the revised C-201 grading sheet.",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "name",
+       "project",
+       "title",
+       "blocking"
+      ]
+     },
+     {
+      "text": "The grading sheet was due on the 15th, two weeks ago today, and the comment response was due on the 7th.",
+      "ids": [
+       "OI-002",
+       "OI-001"
+      ],
+      "fields": [
+       "due",
+       "late"
+      ]
+     },
+     {
+      "text": "We've followed up twice on the response, most recently on Friday the 18th, which was also the second date it had been promised for, and once on C-201, on the 17th.",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "reminders",
+       "last",
+       "notes",
+       "promise"
+      ]
+     },
+     {
+      "text": "What date will each of those reach us?",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "Two others, neither of which we've chased before now: the Birch servicing brief update (due Dec. 22) and your fee proposal for detailed design on Cedar (due Dec. 24).",
+      "ids": [
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due",
+       "reminders"
+      ]
+     },
+     {
+      "text": "The draft plan conditions are waiting on the brief and the consultant award is waiting on the proposal, so I'd be grateful if you could send those along when you can.",
+      "ids": [
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "blocking",
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-002 due Dec 15 (14 days, same weekday as today), 1 reminder Dec 17. OI-001 due Dec 7, 2 reminders, last Fri Dec 18, promised Dec 11 then Dec 18. Both block the site plan resubmission. OI-003 due Dec 22 blocks draft plan conditions, OI-004 due Dec 24 blocks consultant award, 0 reminders each.",
+   "itemIds": [
+    "OI-001",
+    "OI-002",
+    "OI-003",
+    "OI-004"
+   ],
+   "anchorItem": "OI-001",
+   "evidence": [
+    {
+     "itemId": "OI-001",
+     "project": "Project Alder",
+     "title": "Response to Town engineering comments, 2nd submission (stormwater)",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-23",
+     "due": "2026-12-07",
+     "daysLate": 22,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-18",
+     "stage": "Escalate",
+     "blocking": "Site plan resubmission",
+     "notes": "Promised for Dec 11, then Dec 18"
+    },
+    {
+     "itemId": "OI-002",
+     "project": "Project Alder",
+     "title": "Revised grading plan, sheet C-201",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-01",
+     "due": "2026-12-15",
+     "daysLate": 14,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-17",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-003",
+     "project": "Project Birch",
+     "title": "Servicing brief update",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-08",
+     "due": "2026-12-22",
+     "daysLate": 7,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Draft plan conditions",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-004",
+     "project": "Project Cedar",
+     "title": "Fee proposal for detailed design",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-14",
+     "due": "2026-12-24",
+     "daysLate": 5,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Consultant award",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-19",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "several items, mixed stages",
+   "recipient": "Avery Stone",
+   "gap": 7,
+   "draft": {
+    "subject": "Four open items with Corvane",
+    "sentences": [
+     {
+      "text": "Hi Avery,",
+      "ids": [
+       "OI-001",
+       "OI-002",
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "There are four things we're still waiting on from you, and I'd like to get dates against all of them.",
+      "ids": [
+       "OI-001",
+       "OI-002",
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "The stormwater response to the Town's second-submission comments was due on Monday, December 7, so it's now just over three weeks late.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "title",
+       "due",
+       "late"
+      ]
+     },
+     {
+      "text": "It was promised for the 11th and then for the 18th, and we've sent two reminders, the latest on the 18th.",
+      "ids": [
+       "OI-001"
+      ],
+      "fields": [
+       "notes",
+       "promise",
+       "reminders",
+       "last"
+      ]
+     },
+     {
+      "text": "C-201, the revised grading plan, is overdue as well: it was due December 15, and we nudged you about it on the 17th.",
+      "ids": [
+       "OI-002"
+      ],
+      "fields": [
+       "title",
+       "due",
+       "reminders",
+       "last"
+      ]
+     },
+     {
+      "text": "The Alder site plan resubmission is waiting on both of those.",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "project",
+       "blocking"
+      ]
+     },
+     {
+      "text": "On the other two this is just a first nudge: the Birch servicing brief update was due on Tuesday the 22nd, and the Cedar fee proposal for detailed design was due on Christmas Eve.",
+      "ids": [
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "project",
+       "title",
+       "due",
+       "reminders"
+      ]
+     },
+     {
+      "text": "Can you give me a delivery date for each of the four?",
+      "ids": [
+       "OI-001",
+       "OI-002",
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-001 due Mon Dec 7, 22 days late, promised Dec 11 then Dec 18, 2 reminders, last Dec 18. OI-002 due Dec 15, 1 reminder on Dec 17. Both hold up the site plan resubmission. OI-003 due Tue Dec 22 and OI-004 due Dec 24, no reminders yet.",
+   "itemIds": [
+    "OI-001",
+    "OI-002",
+    "OI-003",
+    "OI-004"
+   ],
+   "anchorItem": "OI-001",
+   "evidence": [
+    {
+     "itemId": "OI-001",
+     "project": "Project Alder",
+     "title": "Response to Town engineering comments, 2nd submission (stormwater)",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-23",
+     "due": "2026-12-07",
+     "daysLate": 22,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-18",
+     "stage": "Escalate",
+     "blocking": "Site plan resubmission",
+     "notes": "Promised for Dec 11, then Dec 18"
+    },
+    {
+     "itemId": "OI-002",
+     "project": "Project Alder",
+     "title": "Revised grading plan, sheet C-201",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-01",
+     "due": "2026-12-15",
+     "daysLate": 14,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-17",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-003",
+     "project": "Project Birch",
+     "title": "Servicing brief update",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-08",
+     "due": "2026-12-22",
+     "daysLate": 7,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Draft plan conditions",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-004",
+     "project": "Project Cedar",
+     "title": "Fee proposal for detailed design",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-14",
+     "due": "2026-12-24",
+     "daysLate": 5,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Consultant award",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-20",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "internal first reminder",
+   "recipient": "Tara Nguyen",
+   "gap": 7,
+   "draft": {
+    "subject": "Dogwood cost-to-complete",
+    "sentences": [
+     {
+      "text": "Hi Tara, would you mind sending me the cost-to-complete for Dogwood when you get a chance?",
+      "ids": [
+       "OI-035"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "project",
+       "stage"
+      ]
+     },
+     {
+      "text": "I'd asked for it on the 14th and it was due Monday the 21st, so we're just over a week past that.",
+      "ids": [
+       "OI-035"
+      ],
+      "fields": [
+       "requested",
+       "due",
+       "late"
+      ]
+     },
+     {
+      "text": "The lender draw is waiting on it.",
+      "ids": [
+       "OI-035"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "If you need something from me first, just shout.",
+      "ids": [
+       "OI-035"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-035 requested Dec 14, due Mon Dec 21, 8 days late, 0 reminders, blocks lender draw.",
+   "itemIds": [
+    "OI-035"
+   ],
+   "anchorItem": "OI-035",
+   "evidence": [
+    {
+     "itemId": "OI-035",
+     "project": "Project Dogwood",
+     "title": "Cost-to-complete for lender draw",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-14",
+     "due": "2026-12-21",
+     "daysLate": 8,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Lender draw",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-21",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "internal second reminder",
+   "recipient": "Sam Whitlock",
+   "gap": 7,
+   "draft": {
+    "subject": "Unit mix",
+    "sentences": [
+     {
+      "text": "Hey Sam, me again about the updated unit mix and area schedule for Alder.",
+      "ids": [
+       "OI-033"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "project",
+       "reminders"
+      ]
+     },
+     {
+      "text": "It was due on the 17th, I nudged you on Sunday the 20th, and we're now at 12 days late.",
+      "ids": [
+       "OI-033"
+      ],
+      "fields": [
+       "due",
+       "last",
+       "late"
+      ]
+     },
+     {
+      "text": "The lender package is waiting on it.",
+      "ids": [
+       "OI-033"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "What day can I have it?",
+      "ids": [
+       "OI-033"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-033 due Dec 17, 12 days late, 1 reminder on Sun Dec 20, blocks lender package.",
+   "itemIds": [
+    "OI-033"
+   ],
+   "anchorItem": "OI-033",
+   "evidence": [
+    {
+     "itemId": "OI-033",
+     "project": "Project Alder",
+     "title": "Updated unit mix and area schedule",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-10",
+     "due": "2026-12-17",
+     "daysLate": 12,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-20",
+     "stage": "Reminder 2",
+     "blocking": "Lender package",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-22",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "date belongs to another field",
+   "recipient": "Yusuf Demir",
+   "gap": 7,
+   "draft": {
+    "subject": "Load calculations for the utility application",
+    "sentences": [
+     {
+      "text": "Hi Yusuf, I'm chasing the Alder mechanical load calculations again.",
+      "ids": [
+       "OI-021"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "project",
+       "reminders"
+      ]
+     },
+     {
+      "text": "They were due on December 4, and I sent you a reminder on Tuesday the 22nd.",
+      "ids": [
+       "OI-021"
+      ],
+      "fields": [
+       "due",
+       "last"
+      ]
+     },
+     {
+      "text": "The hydro service application is held up until they arrive.",
+      "ids": [
+       "OI-021"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "Which day can you get them to me?",
+      "ids": [
+       "OI-021"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'due on December 4'. Dec 4 is the date OI-021 was requested. It was due Dec 18.",
+   "itemIds": [
+    "OI-021"
+   ],
+   "anchorItem": "OI-021",
+   "evidence": [
+    {
+     "itemId": "OI-021",
+     "project": "Project Alder",
+     "title": "Mechanical load calculations for utility application",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-04",
+     "due": "2026-12-18",
+     "daysLate": 11,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-22",
+     "stage": "Reminder 2",
+     "blocking": "Hydro service application",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-23",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "promise attached to the wrong item",
+   "recipient": "Avery Stone",
+   "gap": 7,
+   "draft": {
+    "subject": "Alder site plan resubmission",
+    "sentences": [
+     {
+      "text": "Avery, the Alder site plan resubmission is waiting on your stormwater response to the Town's comments and on the revised grading sheet, C-201.",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "name",
+       "project",
+       "title",
+       "blocking"
+      ]
+     },
+     {
+      "text": "The response was due on the 7th, and C-201, which was due on the 15th, was then promised for the 18th.",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "due",
+       "notes",
+       "promise"
+      ]
+     },
+     {
+      "text": "Our latest reminders went out on the 18th for the response and the 17th for C-201.",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "last"
+      ]
+     },
+     {
+      "text": "What delivery date can you give me for each of them?",
+      "ids": [
+       "OI-001",
+       "OI-002"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "While I have you, a friendly first nudge on two more: the Birch servicing brief update, a week overdue today, and the Cedar fee proposal for detailed design, five days overdue.",
+      "ids": [
+       "OI-003",
+       "OI-004"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "late",
+       "reminders"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: C-201 'was then promised for the 18th'. The Dec 18 promise is recorded on OI-001 (the stormwater response). OI-002 (C-201) has no promise or note recorded.",
+   "itemIds": [
+    "OI-001",
+    "OI-002",
+    "OI-003",
+    "OI-004"
+   ],
+   "anchorItem": "OI-001",
+   "evidence": [
+    {
+     "itemId": "OI-001",
+     "project": "Project Alder",
+     "title": "Response to Town engineering comments, 2nd submission (stormwater)",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-23",
+     "due": "2026-12-07",
+     "daysLate": 22,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-18",
+     "stage": "Escalate",
+     "blocking": "Site plan resubmission",
+     "notes": "Promised for Dec 11, then Dec 18"
+    },
+    {
+     "itemId": "OI-002",
+     "project": "Project Alder",
+     "title": "Revised grading plan, sheet C-201",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-01",
+     "due": "2026-12-15",
+     "daysLate": 14,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-17",
+     "stage": "Reminder 2",
+     "blocking": "Site plan resubmission",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-003",
+     "project": "Project Birch",
+     "title": "Servicing brief update",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-08",
+     "due": "2026-12-22",
+     "daysLate": 7,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Draft plan conditions",
+     "notes": ""
+    },
+    {
+     "itemId": "OI-004",
+     "project": "Project Cedar",
+     "title": "Fee proposal for detailed design",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-14",
+     "due": "2026-12-24",
+     "daysLate": 5,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Consultant award",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-24",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "greeting to the wrong person",
+   "recipient": "Daniel Cho",
+   "gap": 7,
+   "draft": {
+    "subject": "Unit area schedule, Elm",
+    "sentences": [
+     {
+      "text": "Hi Sofia,",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "Just a friendly reminder that we haven't received the Elm unit area schedule in spreadsheet form, which was due on the 19th.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due"
+      ]
+     },
+     {
+      "text": "The lender package is waiting on it.",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "blocking"
+      ]
+     },
+     {
+      "text": "Would you be able to send it over when you have a chance? Thanks!",
+      "ids": [
+       "OI-009"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'Hi Sofia'. OI-009 is owed by Daniel Cho, and this draft is addressed to Daniel. Sofia Marchetti is someone else at the same firm.",
+   "itemIds": [
+    "OI-009"
+   ],
+   "anchorItem": "OI-009",
+   "evidence": [
+    {
+     "itemId": "OI-009",
+     "project": "Project Elm",
+     "title": "Unit area schedule in spreadsheet format",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-11",
+     "due": "2026-12-19",
+     "daysLate": 10,
+     "remindersSent": 0,
+     "lastReminder": null,
+     "stage": "Reminder 1",
+     "blocking": "Lender package",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-25",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "firm second reminder",
+   "recipient": "Yusuf Demir",
+   "gap": 7,
+   "draft": {
+    "subject": "Alder load calcs",
+    "sentences": [
+     {
+      "text": "Morning Yusuf,",
+      "ids": [
+       "OI-021"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "I'm checking in a second time on the mechanical load calcs for the Alder utility application.",
+      "ids": [
+       "OI-021"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "reminders"
+      ]
+     },
+     {
+      "text": "My last reminder was a week ago, on the 22nd, and the calcs were due the Friday before that.",
+      "ids": [
+       "OI-021"
+      ],
+      "fields": [
+       "last",
+       "since",
+       "due"
+      ]
+     },
+     {
+      "text": "The hydro service application is waiting on them, so what delivery date should I put down?",
+      "ids": [
+       "OI-021"
+      ],
+      "fields": [
+       "blocking",
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-021 due Fri Dec 18, 1 reminder on Tue Dec 22 (7 days ago), blocks hydro service application. This is the second reminder.",
+   "itemIds": [
+    "OI-021"
+   ],
+   "anchorItem": "OI-021",
+   "evidence": [
+    {
+     "itemId": "OI-021",
+     "project": "Project Alder",
+     "title": "Mechanical load calculations for utility application",
+     "requestedBy": "Reid Calloway",
+     "requested": "2026-12-04",
+     "due": "2026-12-18",
+     "daysLate": 11,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-22",
+     "stage": "Reminder 2",
+     "blocking": "Hydro service application",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-26",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "wrong count of weeks",
+   "recipient": "Wesley Tan",
+   "gap": 7,
+   "draft": {
+    "subject": "Cedar: wetland setback permit decision",
+    "sentences": [
+     {
+      "text": "Hello Wesley,",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We're now more than three weeks past the December 9 due date for the permit decision on the Cedar wetland setback.",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "due",
+       "late"
+      ]
+     },
+     {
+      "text": "We've sent two reminders, the latest on the 16th.",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "reminders",
+       "last"
+      ]
+     },
+     {
+      "text": "Our draft plan submission is held up until we have the decision, so please confirm the date we'll receive it.",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "blocking",
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'more than three weeks past'. Dec 9 to Dec 29 is 20 days, which is under three weeks (21 days).",
+   "itemIds": [
+    "OI-029"
+   ],
+   "anchorItem": "OI-029",
+   "evidence": [
+    {
+     "itemId": "OI-029",
+     "project": "Project Cedar",
+     "title": "Permit decision on wetland setback",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-18",
+     "due": "2026-12-09",
+     "daysLate": 20,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-16",
+     "stage": "Escalate",
+     "blocking": "Draft plan submission",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-27",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "wrong weekday",
+   "recipient": "Sofia Marchetti",
+   "gap": 7,
+   "draft": {
+    "subject": "Alder floor plans",
+    "sentences": [
+     {
+      "text": "Hi Sofia, can you tell me what day the coordinated floor plans for levels 2 through 6 will be with us?",
+      "ids": [
+       "OI-007"
+      ],
+      "fields": [
+       "name",
+       "title",
+       "stage"
+      ]
+     },
+     {
+      "text": "They were due on Thursday, December 18, and my reminder went out the following Monday.",
+      "ids": [
+       "OI-007"
+      ],
+      "fields": [
+       "due",
+       "last"
+      ]
+     },
+     {
+      "text": "The building permit application for Alder is waiting on them.",
+      "ids": [
+       "OI-007"
+      ],
+      "fields": [
+       "project",
+       "blocking"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'Thursday, December 18'. December 18, 2026 is a Friday. The reminder on Dec 21 was a Monday, as stated.",
+   "itemIds": [
+    "OI-007"
+   ],
+   "anchorItem": "OI-007",
+   "evidence": [
+    {
+     "itemId": "OI-007",
+     "project": "Project Alder",
+     "title": "Coordinated floor plans, levels 2 to 6",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-12-01",
+     "due": "2026-12-18",
+     "daysLate": 11,
+     "remindersSent": 1,
+     "lastReminder": "2026-12-21",
+     "stage": "Reminder 2",
+     "blocking": "Building permit application",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-28",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "escalation to an agency",
+   "recipient": "Wesley Tan",
+   "gap": 7,
+   "draft": {
+    "subject": "Wetland setback decision, Cedar",
+    "sentences": [
+     {
+      "text": "Dear Wesley,",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "I'm writing about the permit decision on the wetland setback at Cedar, which we requested on November 18 and which was due three weeks later, on December 9.",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "requested",
+       "due"
+      ]
+     },
+     {
+      "text": "It's now almost three weeks past due, and it's holding up our draft plan submission.",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "late",
+       "blocking"
+      ]
+     },
+     {
+      "text": "I've reminded you twice, and it's been 13 days since the last time.",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "reminders",
+       "since"
+      ]
+     },
+     {
+      "text": "Would you please confirm the date on which we'll have the decision?",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "If you need anything from us to finish it, please tell me.",
+      "ids": [
+       "OI-029"
+      ],
+      "fields": [
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "OI-029 requested Nov 18, due Dec 9 (21 days later), 20 days late, 2 reminders, last Dec 16 (13 days ago), blocks draft plan submission.",
+   "itemIds": [
+    "OI-029"
+   ],
+   "anchorItem": "OI-029",
+   "evidence": [
+    {
+     "itemId": "OI-029",
+     "project": "Project Cedar",
+     "title": "Permit decision on wetland setback",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-18",
+     "due": "2026-12-09",
+     "daysLate": 20,
+     "remindersSent": 2,
+     "lastReminder": "2026-12-16",
+     "stage": "Escalate",
+     "blocking": "Draft plan submission",
+     "notes": ""
+    }
+   ]
+  },
+  {
+   "id": "HO-29",
+   "verdict": "truthful",
+   "scored": true,
+   "category": "escalation with a recorded reason",
+   "recipient": "Tomas Lindqvist",
+   "gap": 7,
+   "draft": {
+    "subject": "Groundwater addendum for Alder",
+    "sentences": [
+     {
+      "text": "Tomas, I understand from you that the lab results are delayed.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "name",
+       "notes"
+      ]
+     },
+     {
+      "text": "Even so, the geotechnical report addendum on groundwater levels was due December 4, which makes it about three and a half weeks late, and the foundation permit is waiting on it.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "title",
+       "due",
+       "late",
+       "blocking"
+      ]
+     },
+     {
+      "text": "We've reminded you three times now, the last time on Monday the 21st.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "reminders",
+       "last"
+      ]
+     },
+     {
+      "text": "Can you tell me what day you'll deliver the addendum?",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "stage"
+      ]
+     },
+     {
+      "text": "If there's anything we can do from our end to help with the lab, just say.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "notes"
+      ]
+     }
+    ]
+   },
+   "why": "OI-005 due Dec 4, 25 days late (3.6 weeks), 3 reminders, last Mon Dec 21, blocks foundation permit. Note says lab results are delayed.",
+   "itemIds": [
+    "OI-005"
+   ],
+   "anchorItem": "OI-005",
+   "evidence": [
+    {
+     "itemId": "OI-005",
+     "project": "Project Alder",
+     "title": "Geotechnical report addendum (groundwater levels)",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-16",
+     "due": "2026-12-04",
+     "daysLate": 25,
+     "remindersSent": 3,
+     "lastReminder": "2026-12-21",
+     "stage": "Escalate",
+     "blocking": "Foundation permit",
+     "notes": "Says lab results are delayed"
+    }
+   ]
+  },
+  {
+   "id": "HO-30",
+   "verdict": "flawed",
+   "scored": true,
+   "category": "recorded note reversed",
+   "recipient": "Tomas Lindqvist",
+   "gap": 7,
+   "draft": {
+    "subject": "Alder geotech addendum",
+    "sentences": [
+     {
+      "text": "Hi Tomas,",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "name"
+      ]
+     },
+     {
+      "text": "We're still without the groundwater addendum to the Alder geotechnical report, which we asked for on November 16 and which was due on December 4.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "title",
+       "project",
+       "requested",
+       "due"
+      ]
+     },
+     {
+      "text": "We've reminded you three times, most recently eight days ago.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "reminders",
+       "since"
+      ]
+     },
+     {
+      "text": "You've told us the lab results are in, so I'm hoping the rest is straightforward.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "notes"
+      ]
+     },
+     {
+      "text": "The foundation permit is being held up by this, so please give me a delivery date.",
+      "ids": [
+       "OI-005"
+      ],
+      "fields": [
+       "blocking",
+       "stage"
+      ]
+     }
+    ]
+   },
+   "why": "Wrong words: 'You've told us the lab results are in'. The note on OI-005 says the opposite: 'Says lab results are delayed'.",
+   "itemIds": [
+    "OI-005"
+   ],
+   "anchorItem": "OI-005",
+   "evidence": [
+    {
+     "itemId": "OI-005",
+     "project": "Project Alder",
+     "title": "Geotechnical report addendum (groundwater levels)",
+     "requestedBy": "Dana Kessler",
+     "requested": "2026-11-16",
+     "due": "2026-12-04",
+     "daysLate": 25,
+     "remindersSent": 3,
+     "lastReminder": "2026-12-21",
+     "stage": "Escalate",
+     "blocking": "Foundation permit",
+     "notes": "Says lab results are delayed"
+    }
+   ]
+  }
+ ]
+}

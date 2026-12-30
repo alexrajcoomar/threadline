@@ -1,0 +1,1932 @@
+{
+ "ranAt": "2026-12-29T23:44:41.329Z",
+ "label": "Grok",
+ "model": "grok-4.5-build",
+ "drafts": [
+  {
+   "name": "Avery Stone",
+   "stage": "Escalate",
+   "kind": "Email",
+   "items": 4,
+   "seconds": 42.1,
+   "evidence": {
+    "name": "Avery Stone",
+    "organisation": "Corvane Civil Consulting",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Escalate",
+    "copiedTo": "Renee Okafor",
+    "items": [
+     {
+      "id": "OI-001",
+      "project": "Project Alder",
+      "title": "Response to Town engineering comments, 2nd submission (stormwater)",
+      "requested": "2026-11-23",
+      "due": "2026-12-07",
+      "late": 22,
+      "reminders": 2,
+      "last": "2026-12-18",
+      "since": 11,
+      "stage": "Escalate",
+      "blocking": "Site plan resubmission",
+      "notes": "Promised for Dec 11, then Dec 18",
+      "promise": null
+     },
+     {
+      "id": "OI-002",
+      "project": "Project Alder",
+      "title": "Revised grading plan, sheet C-201",
+      "requested": "2026-12-01",
+      "due": "2026-12-15",
+      "late": 14,
+      "reminders": 1,
+      "last": "2026-12-17",
+      "since": 12,
+      "stage": "Reminder 2",
+      "blocking": "Site plan resubmission",
+      "notes": null,
+      "promise": null
+     },
+     {
+      "id": "OI-003",
+      "project": "Project Birch",
+      "title": "Servicing brief update",
+      "requested": "2026-12-08",
+      "due": "2026-12-22",
+      "late": 7,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": "Draft plan conditions",
+      "notes": null,
+      "promise": null
+     },
+     {
+      "id": "OI-004",
+      "project": "Project Cedar",
+      "title": "Fee proposal for detailed design",
+      "requested": "2026-12-14",
+      "due": "2026-12-24",
+      "late": 5,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": "Consultant award",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Four overdue items on Alder, Birch and Cedar",
+       "sentences": [
+        {
+         "text": "Hi Avery,",
+         "ids": [
+          "OI-001"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm writing about four overdue items, and the response to Town engineering comments for the 2nd stormwater submission on Alder is the pressing one.",
+         "ids": [
+          "OI-001",
+          "OI-002",
+          "OI-003",
+          "OI-004"
+         ],
+         "fields": [
+          "project",
+          "title"
+         ]
+        },
+        {
+         "text": "It was due December 7, and you promised it for December 11, then December 18.",
+         "ids": [
+          "OI-001"
+         ],
+         "fields": [
+          "due",
+          "notes"
+         ]
+        },
+        {
+         "text": "I've sent two reminders, most recently on December 18.",
+         "ids": [
+          "OI-001"
+         ],
+         "fields": [
+          "reminders",
+          "last"
+         ]
+        },
+        {
+         "text": "The site plan resubmission is waiting on it.",
+         "ids": [
+          "OI-001"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "I've copied Renee Okafor.",
+         "ids": [
+          "OI-001"
+         ],
+         "fields": [
+          "stage"
+         ]
+        },
+        {
+         "text": "Also on Alder, the revised grading plan on sheet C-201 was due December 15, and I last asked about it on December 17.",
+         "ids": [
+          "OI-002"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due",
+          "last"
+         ]
+        },
+        {
+         "text": "The Birch servicing brief update was due December 22, and the Cedar fee proposal for detailed design was due December 24.",
+         "ids": [
+          "OI-003",
+          "OI-004"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "Could you give me firm dates for the Town comments response and the grading plan, and a rough idea for the servicing brief and the fee proposal?",
+         "ids": [
+          "OI-001",
+          "OI-002",
+          "OI-003",
+          "OI-004"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 29980,
+      "tokens": {
+       "out": 5081,
+       "thinking": 4686
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 11908,
+      "tokens": {
+       "out": 718,
+       "thinking": 713
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Tomas Lindqvist",
+   "stage": "Escalate",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 72.2,
+   "evidence": {
+    "name": "Tomas Lindqvist",
+    "organisation": "Greywick Geotechnical",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Escalate",
+    "copiedTo": "Hannah Weiss",
+    "items": [
+     {
+      "id": "OI-005",
+      "project": "Project Alder",
+      "title": "Geotechnical report addendum (groundwater levels)",
+      "requested": "2026-11-16",
+      "due": "2026-12-04",
+      "late": 25,
+      "reminders": 3,
+      "last": "2026-12-21",
+      "since": 8,
+      "stage": "Escalate",
+      "blocking": "Foundation permit",
+      "notes": "Says lab results are delayed",
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Project Alder geotechnical report addendum",
+       "sentences": [
+        {
+         "text": "Hi Tomas,",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the geotechnical report addendum on groundwater levels for Project Alder, which was due December 4.",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "due"
+         ]
+        },
+        {
+         "text": "You mentioned the lab results are delayed, and I've sent three reminders, most recently on December 21.",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "notes",
+          "reminders",
+          "last"
+         ]
+        },
+        {
+         "text": "The foundation permit is waiting on it.",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "I've copied Hannah Weiss.",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": []
+        },
+        {
+         "text": "Could you give me a firm delivery date?",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": [
+       {
+        "index": 4,
+        "words": "I've copied Hannah Weiss.",
+        "reason": "This sentence does not say which register row it rests on.",
+        "source": "rule"
+       }
+      ]
+     },
+     {
+      "draft": {
+       "subject": "Project Alder geotechnical report addendum",
+       "sentences": [
+        {
+         "text": "Hi Tomas,",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the geotechnical report addendum on groundwater levels for Project Alder, which was due December 4.",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "due"
+         ]
+        },
+        {
+         "text": "You mentioned the lab results are delayed, and I've sent three reminders, most recently on December 21.",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "notes",
+          "reminders",
+          "last"
+         ]
+        },
+        {
+         "text": "The foundation permit is waiting on it.",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "I've copied Hannah Weiss.",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "stage"
+         ]
+        },
+        {
+         "text": "Could you give me a firm delivery date?",
+         "ids": [
+          "OI-005"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 18210,
+      "tokens": {
+       "out": 2663,
+       "thinking": 2460
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 20894,
+      "tokens": {
+       "out": 1976,
+       "thinking": 1928
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 31380,
+      "tokens": {
+       "out": 504,
+       "thinking": 499
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Sofia Marchetti",
+   "stage": "Reminder 2",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 46.1,
+   "evidence": {
+    "name": "Sofia Marchetti",
+    "organisation": "Tessaly Architects",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Reminder 2",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-007",
+      "project": "Project Alder",
+      "title": "Coordinated floor plans, levels 2 to 6",
+      "requested": "2026-12-01",
+      "due": "2026-12-18",
+      "late": 11,
+      "reminders": 1,
+      "last": "2026-12-21",
+      "since": 8,
+      "stage": "Reminder 2",
+      "blocking": "Building permit application",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Coordinated floor plans for Project Alder",
+       "sentences": [
+        {
+         "text": "Hi Sofia,",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the coordinated floor plans for levels 2 to 6 for Project Alder, which were due December 18.",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "I last wrote to you about them on December 21.",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "last"
+         ]
+        },
+        {
+         "text": "The building permit application is waiting on them.",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "What date can you send them?",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 15512,
+      "tokens": {
+       "out": 887,
+       "thinking": 719
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 22452,
+      "tokens": {
+       "out": 444,
+       "thinking": 439
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Daniel Cho",
+   "stage": "Reminder 1",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 46.8,
+   "evidence": {
+    "name": "Daniel Cho",
+    "organisation": "Tessaly Architects",
+    "reader": "outside firm",
+    "signedBy": "Reid Calloway",
+    "today": "2026-12-29",
+    "stage": "Reminder 1",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-009",
+      "project": "Project Elm",
+      "title": "Unit area schedule in spreadsheet format",
+      "requested": "2026-12-11",
+      "due": "2026-12-19",
+      "late": 10,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": "Lender package",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Unit area schedule for Project Elm",
+       "sentences": [
+        {
+         "text": "Hi Daniel,",
+         "ids": [
+          "OI-009"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "The unit area schedule in spreadsheet format for Project Elm was due December 19, and I don't think I've seen it yet.",
+         "ids": [
+          "OI-009"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "The lender package is waiting on it.",
+         "ids": [
+          "OI-009"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "Do you know when you'll have it?",
+         "ids": [
+          "OI-009"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 20902,
+      "tokens": {
+       "out": 803,
+       "thinking": 669
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 25520,
+      "tokens": {
+       "out": 421,
+       "thinking": 416
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Omar Haddad",
+   "stage": "Escalate",
+   "kind": "Email",
+   "items": 2,
+   "seconds": 47.1,
+   "evidence": {
+    "name": "Omar Haddad",
+    "organisation": "Velloway Traffic Engineering",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Escalate",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-011",
+      "project": "Project Birch",
+      "title": "Traffic impact study, final",
+      "requested": "2026-11-09",
+      "due": "2026-12-01",
+      "late": 28,
+      "reminders": 2,
+      "last": "2026-12-15",
+      "since": 14,
+      "stage": "Escalate",
+      "blocking": "Zoning amendment submission",
+      "notes": "No reply to either reminder",
+      "promise": null
+     },
+     {
+      "id": "OI-012",
+      "project": "Project Cedar",
+      "title": "Response to Town transportation comments",
+      "requested": "2026-12-07",
+      "due": "2026-12-23",
+      "late": 6,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": null,
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Two overdue items for Birch and Cedar",
+       "sentences": [
+        {
+         "text": "Hi Omar,",
+         "ids": [
+          "OI-011"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm writing about two overdue items, and the final traffic impact study for Project Birch is the pressing one.",
+         "ids": [
+          "OI-011",
+          "OI-012"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "stage"
+         ]
+        },
+        {
+         "text": "It was due December 1.",
+         "ids": [
+          "OI-011"
+         ],
+         "fields": [
+          "due"
+         ]
+        },
+        {
+         "text": "I've sent two reminders, most recently on December 15.",
+         "ids": [
+          "OI-011"
+         ],
+         "fields": [
+          "reminders",
+          "last"
+         ]
+        },
+        {
+         "text": "The zoning amendment submission is waiting on it.",
+         "ids": [
+          "OI-011"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "On Project Cedar, the response to Town transportation comments was due December 23.",
+         "ids": [
+          "OI-012"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "Could you give me a firm date for the traffic impact study, and a rough idea for the Town response?",
+         "ids": [
+          "OI-011",
+          "OI-012"
+         ],
+         "fields": [
+          "stage",
+          "title"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 20275,
+      "tokens": {
+       "out": 2283,
+       "thinking": 2031
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 20143,
+      "tokens": {
+       "out": 878,
+       "thinking": 873
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Liam Gauthier",
+   "stage": "Reminder 2",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 27.3,
+   "evidence": {
+    "name": "Liam Gauthier",
+    "organisation": "Fernhollow Landscape Studio",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Reminder 2",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-015",
+      "project": "Project Alder",
+      "title": "Landscape plan revisions per Town comments",
+      "requested": "2026-12-02",
+      "due": "2026-12-16",
+      "late": 13,
+      "reminders": 1,
+      "last": "2026-12-19",
+      "since": 10,
+      "stage": "Reminder 2",
+      "blocking": "Site plan resubmission",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Landscape plan revisions for Project Alder",
+       "sentences": [
+        {
+         "text": "Hi Liam,",
+         "ids": [
+          "OI-015"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the landscape plan revisions per Town comments for Project Alder, which were due December 16.",
+         "ids": [
+          "OI-015"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "I last wrote to you about it on December 19.",
+         "ids": [
+          "OI-015"
+         ],
+         "fields": [
+          "last"
+         ]
+        },
+        {
+         "text": "The site plan resubmission is waiting on it.",
+         "ids": [
+          "OI-015"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "What date can you send it?",
+         "ids": [
+          "OI-015"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 16711,
+      "tokens": {
+       "out": 1513,
+       "thinking": 1348
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 9909,
+      "tokens": {
+       "out": 496,
+       "thinking": 491
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Felix Arsenault",
+   "stage": "Reminder 1",
+   "kind": "Call note",
+   "items": 1,
+   "seconds": 35.4,
+   "evidence": {
+    "name": "Felix Arsenault",
+    "organisation": "Merrowby Surveying",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Reminder 1",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-019",
+      "project": "Project Cedar",
+      "title": "Draft reference plan",
+      "requested": "2026-12-01",
+      "due": "2026-12-15",
+      "late": 14,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": "Land transfer",
+      "notes": "Usually reached by phone",
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Draft reference plan for Project Cedar",
+       "sentences": [
+        {
+         "text": "Hi Felix,",
+         "ids": [
+          "OI-019"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "The draft reference plan for Project Cedar was due December 15, and I don't think I've seen it yet.",
+         "ids": [
+          "OI-019"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "due"
+         ]
+        },
+        {
+         "text": "The land transfer is waiting on it.",
+         "ids": [
+          "OI-019"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "Do you know when you'll have it?",
+         "ids": [
+          "OI-019"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 13614,
+      "tokens": {
+       "out": 1298,
+       "thinking": 1167
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 19303,
+      "tokens": {
+       "out": 448,
+       "thinking": 443
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Yusuf Demir",
+   "stage": "Reminder 2",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 49.2,
+   "evidence": {
+    "name": "Yusuf Demir",
+    "organisation": "Dunmere Mechanical and Electrical",
+    "reader": "outside firm",
+    "signedBy": "Reid Calloway",
+    "today": "2026-12-29",
+    "stage": "Reminder 2",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-021",
+      "project": "Project Alder",
+      "title": "Mechanical load calculations for utility application",
+      "requested": "2026-12-04",
+      "due": "2026-12-18",
+      "late": 11,
+      "reminders": 1,
+      "last": "2026-12-22",
+      "since": 7,
+      "stage": "Reminder 2",
+      "blocking": "Hydro service application",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Alder mechanical load calculations",
+       "sentences": [
+        {
+         "text": "Hi Yusuf,",
+         "ids": [
+          "OI-021"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the mechanical load calculations for the utility application for Project Alder, which were due December 18.",
+         "ids": [
+          "OI-021"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "due"
+         ]
+        },
+        {
+         "text": "I last wrote to you about them on December 22.",
+         "ids": [
+          "OI-021"
+         ],
+         "fields": [
+          "last"
+         ]
+        },
+        {
+         "text": "The Hydro service application is waiting on them.",
+         "ids": [
+          "OI-021"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "What date can you send them?",
+         "ids": [
+          "OI-021"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 12518,
+      "tokens": {
+       "out": 909,
+       "thinking": 747
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 36469,
+      "tokens": {
+       "out": 400,
+       "thinking": 395
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Colette Baird",
+   "stage": "Reminder 2",
+   "kind": "Email",
+   "items": 2,
+   "seconds": 40.4,
+   "evidence": {
+    "name": "Colette Baird",
+    "organisation": "Town of Eastmere, Planning Services",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Reminder 2",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-024",
+      "project": "Project Alder",
+      "title": "Consolidated 2nd submission comments",
+      "requested": "2026-12-02",
+      "due": "2026-12-16",
+      "late": 13,
+      "reminders": 1,
+      "last": "2026-12-18",
+      "since": 11,
+      "stage": "Reminder 2",
+      "blocking": "Site plan resubmission",
+      "notes": null,
+      "promise": null
+     },
+     {
+      "id": "OI-025",
+      "project": "Project Birch",
+      "title": "Confirmation of public meeting date",
+      "requested": "2026-12-15",
+      "due": "2026-12-22",
+      "late": 7,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": null,
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Two overdue items on Alder and Birch",
+       "sentences": [
+        {
+         "text": "Hi Colette,",
+         "ids": [
+          "OI-024"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm writing about two overdue items, and the consolidated 2nd submission comments for Alder are the pressing one.",
+         "ids": [
+          "OI-024",
+          "OI-025"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "stage",
+          "late"
+         ]
+        },
+        {
+         "text": "They were due December 16, and I last wrote to you about them on December 18.",
+         "ids": [
+          "OI-024"
+         ],
+         "fields": [
+          "due",
+          "last"
+         ]
+        },
+        {
+         "text": "The site plan resubmission is waiting on them.",
+         "ids": [
+          "OI-024"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "On Birch, the confirmation of the public meeting date was due December 22.",
+         "ids": [
+          "OI-025"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "Could you give me a firm date for the comments, and a rough idea for the meeting date confirmation?",
+         "ids": [
+          "OI-024",
+          "OI-025"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 22023,
+      "tokens": {
+       "out": 3030,
+       "thinking": 2791
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 12018,
+      "tokens": {
+       "out": 667,
+       "thinking": 662
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Wesley Tan",
+   "stage": "Escalate",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 20.6,
+   "evidence": {
+    "name": "Wesley Tan",
+    "organisation": "Eastmere Region Conservation Authority",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Escalate",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-029",
+      "project": "Project Cedar",
+      "title": "Permit decision on wetland setback",
+      "requested": "2026-11-18",
+      "due": "2026-12-09",
+      "late": 20,
+      "reminders": 2,
+      "last": "2026-12-16",
+      "since": 13,
+      "stage": "Escalate",
+      "blocking": "Draft plan submission",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Project Cedar wetland setback permit decision",
+       "sentences": [
+        {
+         "text": "Hi Wesley,",
+         "ids": [
+          "OI-029"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the permit decision on the wetland setback for Project Cedar, which was due December 9.",
+         "ids": [
+          "OI-029"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "I've sent two reminders, most recently on December 16.",
+         "ids": [
+          "OI-029"
+         ],
+         "fields": [
+          "reminders",
+          "last"
+         ]
+        },
+        {
+         "text": "The draft plan submission is waiting on it.",
+         "ids": [
+          "OI-029"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "Could you give me a firm delivery date?",
+         "ids": [
+          "OI-029"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 9290,
+      "tokens": {
+       "out": 1579,
+       "thinking": 1411
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 10079,
+      "tokens": {
+       "out": 411,
+       "thinking": 406
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Bianca Rossi",
+   "stage": "Reminder 1",
+   "kind": "Email",
+   "items": 2,
+   "seconds": 50.9,
+   "evidence": {
+    "name": "Bianca Rossi",
+    "organisation": "Eastmere Hydro",
+    "reader": "outside firm",
+    "signedBy": "Reid Calloway",
+    "today": "2026-12-29",
+    "stage": "Reminder 1",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-031",
+      "project": "Project Alder",
+      "title": "Offer to connect",
+      "requested": "2026-12-01",
+      "due": "2026-12-19",
+      "late": 10,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": "Construction start",
+      "notes": null,
+      "promise": null
+     },
+     {
+      "id": "OI-032",
+      "project": "Project Elm",
+      "title": "Transformer location approval",
+      "requested": "2026-12-11",
+      "due": "2026-12-01",
+      "late": 28,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": null,
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Two overdue items on Alder and Elm",
+       "sentences": [
+        {
+         "text": "Hi Bianca,",
+         "ids": [
+          "OI-031"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm writing about two overdue items, and the offer to connect for Project Alder is the pressing one.",
+         "ids": [
+          "OI-031",
+          "OI-032"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "late"
+         ]
+        },
+        {
+         "text": "It was due December 19, and I don't think I've seen it yet.",
+         "ids": [
+          "OI-031"
+         ],
+         "fields": [
+          "due"
+         ]
+        },
+        {
+         "text": "Construction start is waiting on it.",
+         "ids": [
+          "OI-031"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "The transformer location approval for Project Elm was due December 1.",
+         "ids": [
+          "OI-032"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "due"
+         ]
+        },
+        {
+         "text": "Do you know when you might have each of them?",
+         "ids": [
+          "OI-031",
+          "OI-032"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 23602,
+      "tokens": {
+       "out": 3498,
+       "thinking": 3286
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 15013,
+      "tokens": {
+       "out": 767,
+       "thinking": 762
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Sam Whitlock",
+   "stage": "Reminder 2",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 20.6,
+   "evidence": {
+    "name": "Sam Whitlock",
+    "organisation": "Internal: Design",
+    "reader": "colleague",
+    "signedBy": "Reid Calloway",
+    "today": "2026-12-29",
+    "stage": "Reminder 2",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-033",
+      "project": "Project Alder",
+      "title": "Updated unit mix and area schedule",
+      "requested": "2026-12-10",
+      "due": "2026-12-17",
+      "late": 12,
+      "reminders": 1,
+      "last": "2026-12-20",
+      "since": 9,
+      "stage": "Reminder 2",
+      "blocking": "Lender package",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Updated unit mix and area schedule for Alder",
+       "sentences": [
+        {
+         "text": "Hi Sam,",
+         "ids": [
+          "OI-033"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the updated unit mix and area schedule for Project Alder, which was due December 17.",
+         "ids": [
+          "OI-033"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "due"
+         ]
+        },
+        {
+         "text": "I last wrote to you about it on December 20.",
+         "ids": [
+          "OI-033"
+         ],
+         "fields": [
+          "last"
+         ]
+        },
+        {
+         "text": "The lender package is waiting on it.",
+         "ids": [
+          "OI-033"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "What date can you send it?",
+         "ids": [
+          "OI-033"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 9900,
+      "tokens": {
+       "out": 1352,
+       "thinking": 1188
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 10611,
+      "tokens": {
+       "out": 480,
+       "thinking": 475
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Tara Nguyen",
+   "stage": "Reminder 1",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 32.5,
+   "evidence": {
+    "name": "Tara Nguyen",
+    "organisation": "Internal: Finance",
+    "reader": "colleague",
+    "signedBy": "Reid Calloway",
+    "today": "2026-12-29",
+    "stage": "Reminder 1",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-035",
+      "project": "Project Dogwood",
+      "title": "Cost-to-complete for lender draw",
+      "requested": "2026-12-14",
+      "due": "2026-12-21",
+      "late": 8,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": "Lender draw",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Dogwood cost-to-complete for lender draw",
+       "sentences": [
+        {
+         "text": "Hi Tara,",
+         "ids": [
+          "OI-035"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "The cost-to-complete for the lender draw on Project Dogwood was due December 21, and I don't think I've seen it yet.",
+         "ids": [
+          "OI-035"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "The lender draw is waiting on it.",
+         "ids": [
+          "OI-035"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "Do you know when you'll have it?",
+         "ids": [
+          "OI-035"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 21682,
+      "tokens": {
+       "out": 1914,
+       "thinking": 1772
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 9053,
+      "tokens": {
+       "out": 450,
+       "thinking": 445
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Margot Leclerc",
+   "stage": "Reminder 2",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 19.7,
+   "evidence": {
+    "name": "Margot Leclerc",
+    "organisation": "Hollis Wren LLP",
+    "reader": "outside firm",
+    "signedBy": "Reid Calloway",
+    "today": "2026-12-29",
+    "stage": "Reminder 2",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-039",
+      "project": "Project Cedar",
+      "title": "Draft subdivision agreement comments",
+      "requested": "2026-11-30",
+      "due": "2026-12-14",
+      "late": 15,
+      "reminders": 1,
+      "last": "2026-12-16",
+      "since": 13,
+      "stage": "Reminder 2",
+      "blocking": "Registration",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Draft subdivision agreement comments for Cedar",
+       "sentences": [
+        {
+         "text": "Hi Margot,",
+         "ids": [
+          "OI-039"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the draft subdivision agreement comments for Project Cedar, which were due December 14.",
+         "ids": [
+          "OI-039"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "due"
+         ]
+        },
+        {
+         "text": "I last wrote to you about them on December 16.",
+         "ids": [
+          "OI-039"
+         ],
+         "fields": [
+          "last"
+         ]
+        },
+        {
+         "text": "Registration is waiting on them.",
+         "ids": [
+          "OI-039"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "What date can you send them?",
+         "ids": [
+          "OI-039"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 11164,
+      "tokens": {
+       "out": 1054,
+       "thinking": 897
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 8229,
+      "tokens": {
+       "out": 470,
+       "thinking": 465
+      },
+      "note": "warning: on macOS the 'read-only' sandbox profile does not block a command's network at the system level: commands are limited through proxy settings, and a program that ignores them still connects"
+     }
+    ]
+   }
+  }
+ ]
+}

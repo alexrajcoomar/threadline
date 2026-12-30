@@ -1,0 +1,292 @@
+/* Motion says one thing at a time: what is late, whose it is, what was checked, what is done.
+   Every resting state below is right without it. */
+.oGrid {
+  position: relative;
+}
+.strings {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.strings path {
+  fill: none;
+  stroke: var(--signal);
+  stroke-width: 1.6;
+  stroke-dasharray: 1;
+}
+.ovSites .pane,
+.ovSites .building > g:first-child {
+  transition: opacity 0.16s ease-out;
+}
+.ovSites .plots:has([data-active]) .pane:not([data-active]) {
+  opacity: 0.22;
+}
+.ovSites .plots:has([data-active]) .building > g:first-child {
+  opacity: 0.6;
+}
+.ovSites .pane[data-active] .glass {
+  stroke: var(--signal);
+  stroke-width: 3.4px;
+}
+.ovSites .peopleList button[data-on],
+.ovSites .peopleList button:is(:hover, :focus-visible) {
+  background: var(--blush);
+}
+.tallyUp {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Approving */
+.tally {
+  width: 96px;
+  height: 6px;
+  overflow: hidden;
+  background: var(--line);
+}
+.tally i {
+  display: block;
+  height: 100%;
+  background: var(--signal);
+  transform-origin: left;
+  transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+.drafts .letter {
+  position: relative;
+}
+.stamp {
+  position: absolute;
+  right: 26px;
+  bottom: 7px;
+  padding: 3px 12px 4px;
+  border: 2.5px solid var(--signal);
+  color: var(--signal);
+  background: var(--plate);
+  font: 700 17px/1.25 var(--sans);
+  white-space: nowrap;
+  transform: rotate(-2.5deg);
+  pointer-events: none;
+}
+/* One line, in the empty space beside the signature, so it never covers a word */
+.stamp small {
+  margin-left: 6px;
+  font: 500 15px/1.25 var(--sans);
+}
+.drafts .onward {
+  margin-left: auto;
+}
+.drafts .onward small {
+  color: var(--mute);
+  font: 500 15px var(--sans);
+}
+.drafts .onward kbd {
+  margin-left: 6px;
+  padding: 1px 7px;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  background: white;
+  font: 600 13px var(--mono);
+}
+.drafts .finished {
+  display: flex;
+  flex: 1 0 100%;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.drafts .queue nav small[data-state='Approved'] {
+  color: var(--good);
+}
+.drafts .queue nav small[data-state='Approved']::before {
+  content: '✓ ';
+}
+
+/* A planted mistake: struck where it is wrong, and Approve is locked */
+.drafts [data-planted] .letter li[data-pill-state='review'] mark {
+  text-decoration: line-through 2px var(--signal);
+}
+.drafts [data-planted] .decide .primary:disabled::before {
+  content: '';
+  display: inline-block;
+  width: 11px;
+  height: 13px;
+  margin: 0 7px -1px 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 13'%3E%3Cpath d='M2.5 6V3.8a3 3 0 0 1 6 0V6' fill='none' stroke='%2364645f' stroke-width='1.6'/%3E%3Cpath d='M0 5.5h11V13H0z' fill='%2364645f'/%3E%3C/svg%3E")
+    no-repeat;
+}
+
+/* Small things: every control answers a press */
+.goNow,
+.primary,
+.outline,
+.compareFast,
+.peopleList button,
+.oFooter button {
+  transition:
+    background-color 0.14s ease-out,
+    border-color 0.14s ease-out,
+    transform 0.1s ease-out;
+}
+:is(.goNow, .primary, .outline):not(:disabled):active {
+  transform: translateY(1px);
+}
+.goNow span {
+  display: inline-block;
+  transition: transform 0.16s ease-out;
+}
+.goNow:hover span {
+  transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Opening: the floors go up, then the late windows light and the headline counts them */
+  [data-opening] .building {
+    animation: none;
+  }
+  [data-opening] .rise,
+  [data-opening] [data-floor] > .rise {
+    animation: floorUp 0.32s cubic-bezier(0.16, 0.8, 0.46, 1) backwards;
+    animation-delay: calc(var(--f, 0) * 26ms);
+  }
+  [data-opening] .ovSites .pane > * {
+    animation: appear 0.2s ease-out backwards;
+    animation-delay: calc(var(--f, 0) * 26ms + 80ms);
+  }
+  [data-opening] .ovSites .pane[data-late] > * {
+    animation-delay: calc(var(--from) + var(--n) * var(--step));
+  }
+  [data-opening] .ovSites .pane[data-late] .glass {
+    animation: lit 0.42s ease-out backwards;
+    animation-delay: calc(var(--from) + var(--n) * var(--step));
+  }
+  [data-opening] .ovSites .siteName b {
+    animation: appear 0.3s ease-out backwards;
+    animation-delay: calc(var(--from) + 0.7s);
+  }
+  @keyframes floorUp {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+  }
+  @keyframes appear {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes lit {
+    0% {
+      fill: #f7f6f0;
+      stroke: #656960;
+    }
+    45% {
+      fill: #ffd9a8;
+      stroke: var(--signal);
+      stroke-width: 3px;
+    }
+  }
+
+  /* One person, their windows */
+  .strings path {
+    animation: string 0.3s ease-out backwards;
+  }
+  @keyframes string {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+
+  /* A checked letter settles in, and each tick lands with its sentence */
+  .drafts .desk .letter li {
+    animation: settle 0.26s ease-out backwards;
+    animation-delay: calc(var(--i) * 55ms);
+  }
+  .drafts .desk .pill[data-state='verified'] b {
+    display: inline-block;
+    animation: tick 0.3s cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+    animation-delay: calc(var(--i) * 55ms + 180ms);
+  }
+  @keyframes settle {
+    from {
+      opacity: 0;
+      transform: translateY(5px);
+    }
+  }
+  @keyframes tick {
+    from {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+  }
+
+  /* Approve */
+  .stamp {
+    animation: stamp 0.26s cubic-bezier(0.2, 0.9, 0.3, 1.25) backwards;
+  }
+  @keyframes stamp {
+    from {
+      opacity: 0;
+      transform: rotate(-7deg) scale(1.6);
+    }
+  }
+  .drafts .onward,
+  .drafts .finished {
+    animation: settle 0.3s ease-out 0.22s backwards;
+  }
+
+  /* A mistake is struck, and Approve gives a short shake as it locks */
+  .drafts [data-planted] .letter li[data-pill-state='review'] mark {
+    animation: strike 0.36s ease-out backwards;
+  }
+  @keyframes strike {
+    from {
+      text-decoration-color: transparent;
+      background: #f49d72;
+    }
+  }
+  .drafts [data-planted] .decide .primary:disabled {
+    animation: lock 0.3s ease-out;
+  }
+  @keyframes lock {
+    30% {
+      transform: translateX(-3px);
+    }
+    65% {
+      transform: translateX(3px);
+    }
+  }
+
+  /* Received: the light goes out and the count rolls down */
+  .tallyUp[data-rolled] {
+    animation: roll 0.5s cubic-bezier(0.2, 0.9, 0.3, 1.1) 0.18s backwards;
+  }
+  @keyframes roll {
+    from {
+      opacity: 0;
+      transform: translateY(-0.55em);
+    }
+  }
+  .ovSites .pane[data-closing] .glass {
+    animation: out 0.95s ease-in backwards;
+  }
+  @keyframes out {
+    0%,
+    25% {
+      fill: #f49d72;
+      stroke: var(--signal);
+    }
+    45% {
+      fill: #ffd9a8;
+      stroke: var(--signal);
+    }
+  }
+  .receiptTag {
+    animation: appear 0.3s ease-out 0.55s backwards;
+  }
+}

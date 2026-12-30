@@ -1,0 +1,151 @@
+/* Ask for a change: what was asked, what came of it, and the next request. */
+.askai {
+  margin-top: 26px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+.askai h3 {
+  margin: 0 0 12px;
+  font: 600 16px/1.3 var(--sans);
+}
+.askai h3 small {
+  margin-left: 8px;
+  color: var(--mute);
+  font: 400 14px/1.3 var(--sans);
+}
+.askai ol {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+}
+.askai li {
+  padding-left: 14px;
+  border-left: 3px solid var(--line);
+}
+.askai li[data-state='running'],
+.askai li[data-state='waiting'],
+.askai li[data-state='changed'] {
+  border-left-color: var(--ink);
+}
+.askai li[data-state='refused'],
+.askai li[data-state='stopped'],
+.askai li[data-state='unread'],
+.askai li[data-state='failed'] {
+  border-left-color: var(--signal);
+}
+.askai q {
+  display: block;
+  overflow-wrap: anywhere;
+  font: 500 16px/1.45 var(--serif, Georgia, serif);
+}
+.askai li p,
+.askai .off,
+.askai form p {
+  margin: 4px 0 0;
+  color: var(--mute);
+  font: 400 15px/1.5 var(--sans);
+}
+.askai li p b {
+  color: var(--ink);
+}
+.askai li[data-state='refused'] p b,
+.askai li[data-state='stopped'] p b,
+.askai li[data-state='unread'] p b,
+.askai li[data-state='failed'] p b {
+  color: var(--signal);
+}
+.askai .place {
+  display: block;
+  color: var(--ink);
+}
+.askai .acts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 8px;
+}
+.askai details {
+  margin-top: 6px;
+  font: 400 15px/1.5 var(--sans);
+}
+.askai summary {
+  cursor: pointer;
+}
+.askai del {
+  color: var(--mute);
+  text-decoration-color: var(--signal);
+}
+.askai ins {
+  background: var(--wash);
+  text-decoration: none;
+  box-shadow: 0 0 0 3px var(--wash);
+}
+.askai details p[data-bad] {
+  color: var(--signal);
+}
+.askai form {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 10px;
+}
+.askai .chips {
+  display: flex;
+  gap: 8px;
+}
+.askai .chips button {
+  padding: 8px 13px;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  background: var(--plate);
+  font: 500 15px/1.2 var(--sans);
+  cursor: pointer;
+}
+.askai .chips button:hover:not(:disabled) {
+  color: var(--plate);
+  background: var(--ink);
+}
+.askai .chips button:disabled {
+  border-color: var(--line);
+  color: var(--mute);
+  cursor: default;
+}
+.askai textarea {
+  field-sizing: content;
+  min-width: 0;
+  max-height: 7em;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  background: var(--plate);
+  font: 400 15px/1.4 var(--sans);
+  resize: none;
+}
+.askai textarea[aria-invalid] {
+  border-color: var(--signal);
+}
+.askai form p {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.askai form p[role='alert'] {
+  color: var(--signal);
+}
+.askai .off {
+  margin: 0;
+}
+/* The sentences a request changed, marked at the edge so that no word is covered */
+.letter li[data-changed] {
+  box-shadow: -3px 0 0 var(--ink);
+}
+@media (max-width: 1100px) {
+  .askai form {
+    grid-template-columns: 1fr auto;
+  }
+  .askai .chips {
+    grid-column: 1 / -1;
+  }
+}

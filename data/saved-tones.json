@@ -1,0 +1,235 @@
+{
+ "ranAt": "2026-12-30T05:32:11.856Z",
+ "label": "Grok",
+ "model": "grok-4.5-build",
+ "drafts": [
+  {
+   "name": "Sofia Marchetti",
+   "stage": "Reminder 2",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 21,
+   "evidence": {
+    "name": "Sofia Marchetti",
+    "organisation": "Tessaly Architects",
+    "reader": "outside firm",
+    "signedBy": "Dana Kessler",
+    "today": "2026-12-29",
+    "stage": "Reminder 2",
+    "tone": "friendly",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-007",
+      "project": "Project Alder",
+      "title": "Coordinated floor plans, levels 2 to 6",
+      "requested": "2026-12-01",
+      "due": "2026-12-18",
+      "late": 11,
+      "reminders": 1,
+      "last": "2026-12-21",
+      "since": 8,
+      "stage": "Reminder 2",
+      "blocking": "Building permit application",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Coordinated floor plans for Project Alder",
+       "sentences": [
+        {
+         "text": "Hi Sofia,",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "The coordinated floor plans for levels 2 to 6 on Project Alder were due December 18, and I don't think I've seen them yet.",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "project",
+          "title",
+          "due"
+         ]
+        },
+        {
+         "text": "I sent one reminder on December 21.",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "reminders",
+          "last"
+         ]
+        },
+        {
+         "text": "The building permit application is waiting on them.",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "Do you know when you might have them ready?",
+         "ids": [
+          "OI-007"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 16959,
+      "tokens": {
+       "out": 2307,
+       "thinking": 2133
+      }
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 4052,
+      "tokens": {
+       "out": 412,
+       "thinking": 407
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Daniel Cho",
+   "stage": "Reminder 1",
+   "kind": "Email",
+   "items": 1,
+   "seconds": 16.2,
+   "evidence": {
+    "name": "Daniel Cho",
+    "organisation": "Tessaly Architects",
+    "reader": "outside firm",
+    "signedBy": "Reid Calloway",
+    "today": "2026-12-29",
+    "stage": "Reminder 1",
+    "tone": "firm",
+    "copiedTo": null,
+    "items": [
+     {
+      "id": "OI-009",
+      "project": "Project Elm",
+      "title": "Unit area schedule in spreadsheet format",
+      "requested": "2026-12-11",
+      "due": "2026-12-19",
+      "late": 10,
+      "reminders": 0,
+      "last": null,
+      "since": null,
+      "stage": "Reminder 1",
+      "blocking": "Lender package",
+      "notes": null,
+      "promise": null
+     }
+    ]
+   },
+   "result": {
+    "attempts": [
+     {
+      "draft": {
+       "subject": "Unit area schedule for Project Elm",
+       "sentences": [
+        {
+         "text": "Hi Daniel,",
+         "ids": [
+          "OI-009"
+         ],
+         "fields": [
+          "name"
+         ]
+        },
+        {
+         "text": "I'm following up on the unit area schedule in spreadsheet format for Project Elm, which was due December 19.",
+         "ids": [
+          "OI-009"
+         ],
+         "fields": [
+          "title",
+          "project",
+          "due"
+         ]
+        },
+        {
+         "text": "The lender package is waiting on it.",
+         "ids": [
+          "OI-009"
+         ],
+         "fields": [
+          "blocking"
+         ]
+        },
+        {
+         "text": "What date can you send it?",
+         "ids": [
+          "OI-009"
+         ],
+         "fields": [
+          "stage"
+         ]
+        }
+       ]
+      },
+      "findings": []
+     }
+    ],
+    "audit": "done",
+    "calls": [
+     {
+      "job": "draft",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.5-build",
+      "ms": 8974,
+      "tokens": {
+       "out": 1283,
+       "thinking": 1153
+      }
+     },
+     {
+      "job": "audit",
+      "provider": "grok-cli",
+      "label": "Grok",
+      "model": "grok-4.6-build",
+      "ms": 7255,
+      "tokens": {
+       "out": 660,
+       "thinking": 655
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
