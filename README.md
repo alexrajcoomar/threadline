@@ -3,7 +3,9 @@
 A project manager keeps an Excel register of drawings, reports and sign-offs that other people owe. Threadline reads it and turns it into one checked letter per person.
 Code decides the facts, AI writes the letter, and two checks hold every sentence against the register before the manager approves it. **Nothing is ever sent.**
 
-![Threadline skyline overview](docs/screenshots/01-skyline-overview.png)
+[![Threadline skyline overview](docs/screenshots/01-skyline-overview.png)](https://youtu.be/aSgRKhiL49s)
+
+**[Watch the 2:37 demo video](https://youtu.be/aSgRKhiL49s)**
 
 *The sample workbook: 42 items, 24 of them overdue across 5 projects. Each building is a project, each window is an item, and **Who to contact** ranks the 14 people due a chase.*
 
