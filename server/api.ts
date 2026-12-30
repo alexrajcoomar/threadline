@@ -35,11 +35,14 @@ export async function handle(req: IncomingMessage, res: ServerResponse) {
     res.end(JSON.stringify(data))
   }
   if (req.url === '/status' && req.method === 'GET') return send(await detectProvider())
-  let sameOrigin = false
-  try {
-    sameOrigin = !!req.headers.origin && new URL(req.headers.origin).host === req.headers.host
-  } catch {
-    // A malformed Origin is not ours.
+  const site = req.headers['sec-fetch-site']
+  let sameOrigin = site === 'same-origin' || site === 'none'
+  if (!sameOrigin && !site) {
+    try {
+      sameOrigin = !!req.headers.origin && new URL(req.headers.origin).host === req.headers.host
+    } catch {
+      // A malformed Origin is not ours.
+    }
   }
   if (
     req.method !== 'POST' ||

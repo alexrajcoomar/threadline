@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "start": "vite --host 127.0.0.1",
+    "start": "node --import tsx server/serve.ts",
     "test": "node --import tsx --test tests/*.test.ts",
     "build": "tsc --noEmit && vite build",
     "evaluate": "node --env-file-if-exists=.env --import tsx eval/run.ts",
@@ -20,14 +20,14 @@
     "@fontsource/source-serif-4": "^6.0.2",
     "exceljs": "^4.4.0",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "tsx": "^4.23.18"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "prettier": "^3.10.3",
-    "tsx": "^4.23.18",
     "typescript": "^7.1.2",
     "vite": "^8.4.6"
   }
